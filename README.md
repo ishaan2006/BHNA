@@ -14,9 +14,16 @@
 
 I trained neural networks to compose up to eight operations on four-dimensional vectors. With 240 trained units to spend, giving every operation an equal share lost to a dense network. Giving the harder operations more units changed the result. The specialists beat the tuned dense model and the learned-routing mixture of experts while activating **2–3× fewer units per input**.
 
-## The result that held up
+## Replication on five fresh seeds
 
-An allocation of 20 units for each of four easier operations and 80 for each of two harder ones beat the tuned dense baseline by 0.17 on the log₁₀ unexplained-variance scale. All four preregistered replication comparisons retained their verdict on five fresh seeds without retuning. Choosing widths automatically from validation error subsequently matched or slightly improved on the hand allocation.
+I fixed the allocation at 20 units for each of the four easier operations and 80 for each of the two harder ones. On fresh seeds, the specialists won all four preregistered comparisons without retuning. The table reports the paired difference in log₁₀ unexplained variance. Negative values favor the specialists.
+
+| Baseline | Two operations, mean difference [90% CI] | Eight operations, mean difference [90% CI] |
+|---|---:|---:|
+| Dense network | −0.120 [−0.171, −0.069] | −0.168 [−0.222, −0.114] |
+| Top-1 mixture of experts | −0.458 [−0.512, −0.404] | −0.512 [−0.570, −0.454] |
+
+At depth eight, the latter difference corresponds to about **31% of the mixture-of-experts baseline’s unexplained variance** on a geometric-mean basis. The confirmatory comparisons use seeds 5–9. The figure above shows the earlier seeds 0–4. [Replication statistics](paper/generated/findings_replication.tex)
 
 ### Capacity allocation in the hand-set model
 
@@ -49,18 +56,16 @@ The task has six atomic operations on vectors in ℝ⁴: rotate, scale, shear, t
 | A10 | Plug in a never-seen operation (L2-normalize) with its data only | Specialists ≈ gated dense; tie replay at depth 2, beat it at depth 8 |
 | A11 | Widths chosen automatically from validation error (no hand choice) | **Specialists better** (−0.14 / −0.21 vs. dense); matches or slightly beats the hand allocation |
 
-In short, when each op's capacity matches its difficulty, specialists compose more accurately than every capacity-matched alternative tested here. They also activate 2–3× fewer units per input and make the operation easier to infer from examples. They avoid forgetting when a skill is added, but so does any design that routes new capacity away from old operations.
-
-The main limitations are in the paper: a small synthetic task, a single device type (Apple MPS), and fixed design choices: a width grid and a 240-unit budget. A11 shows the hand-chosen A4 allocation is not needed.
+The experiment covers six synthetic operations, a fixed budget of 240 units and one device type (Apple MPS). A11 tests the allocation rule itself: choosing widths from validation error matched or slightly improved on the hand allocation.
 
 ## Reproducing
 
 ```bash
-python -m venv .venv && .venv/bin/pip install -r requirements-lock.txt   # Python 3.12
-make test            # unit tests
-make verify          # recompute every preregistered verdict from per-seed results (no training)
-make tables paper    # regenerate paper tables/figure and build paper/main.pdf (needs pdflatex)
-make manifest-check  # verify local checkpoints against campaign/CHECKPOINT_MANIFEST.json
+python3.12 -m venv .venv && .venv/bin/pip install -r requirements-lock.txt   # Python 3.12
+make PY=.venv/bin/python test            # unit tests
+make PY=.venv/bin/python verify          # recompute every preregistered verdict from per-seed results (no training)
+make PY=.venv/bin/python PDFLATEX=pdflatex paper  # regenerate paper tables/figure and build paper/main.pdf (needs pdflatex)
+make PY=.venv/bin/python manifest-check  # verify local checkpoints against campaign/CHECKPOINT_MANIFEST.json
 ```
 
 The `Makefile` also has a commented "full rerun" section listing, in order, the commands that regenerate every result from scratch:
