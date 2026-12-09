@@ -1,0 +1,20 @@
+name: Publish project source
+on: [push]
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.actor == 'ishaan2006'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and publish the project tree
+        run: |
+          echo '205f9a8096c89a63b0e3ade79c2775f21d68c9b4240118a521332d28ed0de5bf  project-source.tar.gz' | sha256sum -c -
+          tar xzf project-source.tar.gz
+          rm project-source.tar.gz .github/workflows/publish-source.yml
+          git config user.name 'Ishaan Dixit'
+          git config user.email '62216777+ishaan2006@users.noreply.github.com'
+          git add -Af .
+          git commit -m 'Publish BHNA source, documentation and results'
+          git push origin HEAD:main
