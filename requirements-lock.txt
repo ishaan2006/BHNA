@@ -1,0 +1,11 @@
+# Exact versions of the packages the code imports, taken from the project venv
+# (/Users/ishaandixit/interesting_project/.venv) with `uv pip freeze`, filtered to
+# torch, numpy, pyyaml, scipy, scikit-learn, matplotlib and pytest.
+# Python 3.12.16 (the venv interpreter; pyproject.toml allows >=3.11,<3.14).
+matplotlib==3.11.2
+numpy==2.5.4
+pytest==9.2.0
+pyyaml==6.0.3
+scikit-learn==1.9.1
+scipy==1.18.1
+torch==2.15.0

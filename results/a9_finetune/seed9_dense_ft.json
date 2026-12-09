@@ -1,0 +1,70 @@
+{
+  "arm": "dense_ft",
+  "backend": {
+    "checkpoint_sha256": "6dcf757b8de71f2244955b27aee7ec47dd4807db87e9a40397a0388200132367",
+    "mask_sha256": "22bca55ca45693530be2eefb38bfd811f24d3abdf05e92c5969ea449cf4e8a60",
+    "parent_checkpoint": "phase1_general_seed9.pt",
+    "parent_checkpoint_sha256": "f89e97c71ea97c5c45d7a494b2caba37ccf2ec1b830d8ef9836f52ba21856063"
+  },
+  "backend_lr": 0.001,
+  "backend_trainable_coordinates": 61920,
+  "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a9_finetune/seed9/dense_ft.pt",
+  "checkpoint_sha256": "21e0ebe8d4da0566999e1e0ac1b66a2822d0f28ec2d0cba57e54e0b291418d37",
+  "depths": {
+    "2": {
+      "fvu": 0.001477753547312055,
+      "log10_fvu": -2.8303979894643043,
+      "r2": 0.998522246452688
+    },
+    "3": {
+      "fvu": 0.002356464484857712,
+      "log10_fvu": -2.6277391012667684,
+      "r2": 0.9976435355151423
+    },
+    "4": {
+      "fvu": 0.0037675678015840486,
+      "log10_fvu": -2.4239389233294926,
+      "r2": 0.996232432198416
+    },
+    "6": {
+      "fvu": 0.005025360672290868,
+      "log10_fvu": -2.298832763287657,
+      "r2": 0.9949746393277091
+    },
+    "8": {
+      "fvu": 0.009088796194678062,
+      "log10_fvu": -2.0414936349991257,
+      "r2": 0.9909112038053219
+    }
+  },
+  "device": "mps",
+  "epochs": 10,
+  "experiment_id": "bhna_v1_a9_incontext_finetune",
+  "final_train_loss": 0.0007085495686086388,
+  "finetune": true,
+  "k": 4,
+  "n_eval": 4000,
+  "n_train": 60000,
+  "op_accuracy": {
+    "0": 0.9994999766349792,
+    "1": 0.9980000257492065,
+    "2": 0.9982500076293945,
+    "3": 0.9992499947547913,
+    "4": 0.9972500205039978,
+    "5": 0.9907500147819519
+  },
+  "op_accuracy_mean": 0.9971666733423868,
+  "per_op_r2": {
+    "0": 0.9996047269996362,
+    "1": 0.9996573390275205,
+    "2": 0.9997562819262219,
+    "3": 0.9998202881875143,
+    "4": 0.9964807928551924,
+    "5": 0.9975825268692019
+  },
+  "seed": 9,
+  "slope": 0.1232041578031021,
+  "tiny": false,
+  "updates": 14070,
+  "wall_time_s": 63.6276793750003
+}

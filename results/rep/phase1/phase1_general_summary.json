@@ -1,0 +1,473 @@
+{
+  "experiment_id": "bhna_v1_phase1_general",
+  "seeds": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "calibration_round": 0,
+  "gate_passed": true,
+  "gate_thresholds": {
+    "atomic_r2_min": 0.98,
+    "atomic_mse_max": 0.02,
+    "familiar_r2_min": 0.95,
+    "familiar_mse_max": 0.05,
+    "heldout_r2_max": 0.65,
+    "oracle_r2_min": 0.999999,
+    "max_calibration_rounds": 3,
+    "allow_l2_normalize": false,
+    "allow_seventh_op": false
+  },
+  "gate_checks": {
+    "atomic_r2_ok": true,
+    "atomic_mse_ok": true,
+    "familiar_r2_ok": true,
+    "familiar_mse_ok": true,
+    "heldout_r2_ok": true
+  },
+  "aggregate": {
+    "atomic_r2_mean": 0.997595305333458,
+    "atomic_r2_std": 0.0003133858947347615,
+    "atomic_mse_mean": 0.002388967666774988,
+    "atomic_mse_std": 0.0003180280266008825,
+    "familiar_r2_mean": 0.9805188716073628,
+    "familiar_r2_std": 0.0020560368961606403,
+    "familiar_mse_mean": 0.019171172007918357,
+    "familiar_mse_std": 0.0018261923551346954,
+    "heldout_r2_mean": 0.5969486583988433,
+    "heldout_r2_std": 0.014917187244260768,
+    "heldout_mse_mean": 0.39896259903907777,
+    "heldout_mse_std": 0.012703582231577836,
+    "depth3_r2_mean": 0.684541550821255,
+    "depth3_r2_std": 0.010976916913139062,
+    "depth3_mse_mean": 0.3111656725406647,
+    "depth3_mse_std": 0.011565660872626242,
+    "active_params": 43524,
+    "total_params": 151110,
+    "active_flops": 85760
+  },
+  "calibration_history": [
+    {
+      "round": 0,
+      "gate_passed": true,
+      "underfit": false,
+      "heldout_too_high": false,
+      "checks": {
+        "atomic_r2_ok": true,
+        "atomic_mse_ok": true,
+        "familiar_r2_ok": true,
+        "familiar_mse_ok": true,
+        "heldout_r2_ok": true
+      },
+      "aggregate": {
+        "atomic_r2_mean": 0.997595305333458,
+        "atomic_r2_std": 0.0003133858947347615,
+        "atomic_mse_mean": 0.002388967666774988,
+        "atomic_mse_std": 0.0003180280266008825,
+        "familiar_r2_mean": 0.9805188716073628,
+        "familiar_r2_std": 0.0020560368961606403,
+        "familiar_mse_mean": 0.019171172007918357,
+        "familiar_mse_std": 0.0018261923551346954,
+        "heldout_r2_mean": 0.5969486583988433,
+        "heldout_r2_std": 0.014917187244260768,
+        "heldout_mse_mean": 0.39896259903907777,
+        "heldout_mse_std": 0.012703582231577836,
+        "depth3_r2_mean": 0.684541550821255,
+        "depth3_r2_std": 0.010976916913139062,
+        "depth3_mse_mean": 0.3111656725406647,
+        "depth3_mse_std": 0.011565660872626242,
+        "active_params": 43524,
+        "total_params": 151110,
+        "active_flops": 85760
+      },
+      "actions": []
+    }
+  ],
+  "per_seed": [
+    {
+      "experiment_id": "bhna_v1_phase1_general",
+      "seed": 5,
+      "active_params": 43524,
+      "total_params": 151110,
+      "active_flops": 85760,
+      "atomic_r2": 0.9977072321972931,
+      "familiar_r2": 0.9810437602979273,
+      "heldout_r2": 0.5801821676826139,
+      "depth3_r2": 0.6741215402266898,
+      "mean_iia": null,
+      "checkpoint_path": "checkpoints/rep_phase1/phase1_general_seed5.pt",
+      "atomic_mse": 0.0023058115039020777,
+      "familiar_mse": 0.018957408145070076,
+      "heldout_mse": 0.41049203276634216,
+      "depth3_mse": 0.3258695602416992,
+      "calibration_round": 0,
+      "gate_passed": true
+    },
+    {
+      "experiment_id": "bhna_v1_phase1_general",
+      "seed": 6,
+      "active_params": 43524,
+      "total_params": 151110,
+      "active_flops": 85760,
+      "atomic_r2": 0.9972105060338458,
+      "familiar_r2": 0.9784018563455786,
+      "heldout_r2": 0.5882222148657714,
+      "depth3_r2": 0.6907725074988802,
+      "mean_iia": null,
+      "checkpoint_path": "checkpoints/rep_phase1/phase1_general_seed6.pt",
+      "atomic_mse": 0.0027744504623115063,
+      "familiar_mse": 0.02058490179479122,
+      "heldout_mse": 0.4084087610244751,
+      "depth3_mse": 0.3071140944957733,
+      "calibration_round": 0,
+      "gate_passed": true
+    },
+    {
+      "experiment_id": "bhna_v1_phase1_general",
+      "seed": 7,
+      "active_params": 43524,
+      "total_params": 151110,
+      "active_flops": 85760,
+      "atomic_r2": 0.9976823392816517,
+      "familiar_r2": 0.9786715549532562,
+      "heldout_r2": 0.6197582086394644,
+      "depth3_r2": 0.6794300688892434,
+      "mean_iia": null,
+      "checkpoint_path": "checkpoints/rep_phase1/phase1_general_seed7.pt",
+      "atomic_mse": 0.002250369405373931,
+      "familiar_mse": 0.021107029169797897,
+      "heldout_mse": 0.3788745701313019,
+      "depth3_mse": 0.3116303086280823,
+      "calibration_round": 0,
+      "gate_passed": true
+    },
+    {
+      "experiment_id": "bhna_v1_phase1_general",
+      "seed": 8,
+      "active_params": 43524,
+      "total_params": 151110,
+      "active_flops": 85760,
+      "atomic_r2": 0.998010250874602,
+      "familiar_r2": 0.9810502276519609,
+      "heldout_r2": 0.5961751652576692,
+      "depth3_r2": 0.7007068555820255,
+      "mean_iia": null,
+      "checkpoint_path": "checkpoints/rep_phase1/phase1_general_seed8.pt",
+      "atomic_mse": 0.001978133572265506,
+      "familiar_mse": 0.01875028945505619,
+      "heldout_mse": 0.4016367793083191,
+      "depth3_mse": 0.29464295506477356,
+      "calibration_round": 0,
+      "gate_passed": true
+    },
+    {
+      "experiment_id": "bhna_v1_phase1_general",
+      "seed": 9,
+      "active_params": 43524,
+      "total_params": 151110,
+      "active_flops": 85760,
+      "atomic_r2": 0.9973661982798973,
+      "familiar_r2": 0.9834269587880909,
+      "heldout_r2": 0.6004055355486975,
+      "depth3_r2": 0.6776767819094365,
+      "mean_iia": null,
+      "checkpoint_path": "checkpoints/rep_phase1/phase1_general_seed9.pt",
+      "atomic_mse": 0.00263607339002192,
+      "familiar_mse": 0.016456231474876404,
+      "heldout_mse": 0.39540085196495056,
+      "depth3_mse": 0.316571444272995,
+      "calibration_round": 0,
+      "gate_passed": true
+    }
+  ],
+  "config": {
+    "experiment_id": "bhna_v1_phase1_general",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "model": {
+      "in_dim": 26,
+      "d_model": 64,
+      "num_layers": 2,
+      "activation": "gelu",
+      "d_substrate": 512,
+      "reserve_units": 128,
+      "total_neuron_budget": 640,
+      "V_FFN": 96,
+      "H_FFN": 32,
+      "alpha_V": 0.0,
+      "alpha_H": 0.0
+    },
+    "slices": {
+      "U": [
+        0,
+        64
+      ],
+      "G1": [
+        64,
+        112
+      ],
+      "G2": [
+        112,
+        160
+      ],
+      "general_active": [
+        0,
+        160
+      ],
+      "S1_priv": [
+        160,
+        200
+      ],
+      "S2_priv": [
+        200,
+        240
+      ],
+      "S3_priv": [
+        240,
+        280
+      ],
+      "S4_priv": [
+        280,
+        320
+      ],
+      "S5_priv": [
+        320,
+        360
+      ],
+      "S6_priv": [
+        360,
+        400
+      ],
+      "D_lin_priv": [
+        400,
+        456
+      ],
+      "D_vec_priv": [
+        456,
+        512
+      ],
+      "specialist_breakdown": {
+        "private": 24,
+        "sub": 16,
+        "total_per_specialist": 40,
+        "specialists_per_domain": 3,
+        "domain_breakdown": {
+          "private": 72,
+          "sub": 48,
+          "total": 120
+        }
+      },
+      "proportional_expansion_fixed_tail": 352
+    },
+    "data": {
+      "ops": [
+        "rotate",
+        "scale",
+        "shear",
+        "translate",
+        "project",
+        "reflect"
+      ],
+      "none_op_name": "NONE",
+      "num_active_ops": 6,
+      "none_op_id": 6,
+      "x_dim": 4,
+      "param_dim": 4,
+      "n_train": 60000,
+      "n_eval": 4000,
+      "familiar_offsets": [
+        1
+      ],
+      "heldout_offsets": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "atomic_ratio": 0.5,
+      "min_param_norm": 0.25,
+      "num_workers": 0
+    },
+    "training": {
+      "epochs": 40,
+      "batch_size": 256,
+      "lr": 0.003,
+      "optimizer": "adamw",
+      "weight_decay": 0.0,
+      "scheduler": "cosine",
+      "eta_min": 0.0,
+      "loss": "mse",
+      "device": "mps",
+      "checkpoint_dir": "checkpoints",
+      "results_dir": "results"
+    },
+    "gates": {
+      "atomic_r2_min": 0.98,
+      "atomic_mse_max": 0.02,
+      "familiar_r2_min": 0.95,
+      "familiar_mse_max": 0.05,
+      "heldout_r2_max": 0.65,
+      "oracle_r2_min": 0.999999,
+      "max_calibration_rounds": 3,
+      "allow_l2_normalize": false,
+      "allow_seventh_op": false
+    },
+    "freeze_schedule": {
+      "phase_1": {
+        "description": "General Cloud training on Universal and General slices (U, G1, G2)",
+        "trainable": [
+          "U",
+          "G1",
+          "G2",
+          "input_stem",
+          "norms",
+          "readout"
+        ],
+        "frozen": [
+          "S1_priv",
+          "S2_priv",
+          "S3_priv",
+          "S4_priv",
+          "S5_priv",
+          "S6_priv",
+          "D_lin_priv",
+          "D_vec_priv",
+          "V_FFN",
+          "H_FFN",
+          "alpha_V",
+          "alpha_H"
+        ]
+      },
+      "phase_2": {
+        "description": "Domain-private representation training (D_lin_priv, D_vec_priv)",
+        "trainable": [
+          "D_lin_priv",
+          "D_vec_priv"
+        ],
+        "frozen": [
+          "U",
+          "G1",
+          "G2",
+          "general_active",
+          "input_stem",
+          "norms",
+          "readout",
+          "S1_priv",
+          "S2_priv",
+          "S3_priv",
+          "S4_priv",
+          "S5_priv",
+          "S6_priv",
+          "V_FFN",
+          "H_FFN",
+          "alpha_V",
+          "alpha_H"
+        ]
+      },
+      "phase_3": {
+        "description": "Specialist training on S_k_priv (one specialist slice trainable at a time)",
+        "trainable": [
+          "S_k_priv"
+        ],
+        "frozen": [
+          "U",
+          "G1",
+          "G2",
+          "general_active",
+          "input_stem",
+          "norms",
+          "readout",
+          "D_lin_priv",
+          "D_vec_priv",
+          "other_specialists",
+          "V_FFN",
+          "H_FFN",
+          "alpha_V",
+          "alpha_H"
+        ],
+        "note": "Slice-level gradient masking hooks on W1, b1, W2; e.g., 160:200 for S1_priv"
+      },
+      "phase_4": {
+        "description": "Upward-inherited specialist sub-slot integration (S_k^sub)",
+        "trainable": [
+          "S_k_sub"
+        ],
+        "frozen": [
+          "U",
+          "G1",
+          "G2",
+          "general_active",
+          "input_stem",
+          "norms",
+          "readout",
+          "S_k_private_core",
+          "D_lin_priv",
+          "D_vec_priv",
+          "V_FFN",
+          "H_FFN",
+          "alpha_V",
+          "alpha_H"
+        ]
+      },
+      "phase_5": {
+        "description": "Vertical standalone reserve FFN integration (V_FFN, alpha_V)",
+        "trainable": [
+          "V_FFN",
+          "alpha_V"
+        ],
+        "frozen": [
+          "U",
+          "G1",
+          "G2",
+          "general_active",
+          "input_stem",
+          "norms",
+          "readout",
+          "S1_priv",
+          "S2_priv",
+          "S3_priv",
+          "S4_priv",
+          "S5_priv",
+          "S6_priv",
+          "D_lin_priv",
+          "D_vec_priv",
+          "H_FFN",
+          "alpha_H"
+        ]
+      },
+      "phase_6": {
+        "description": "Horizontal standalone reserve FFN integration (H_FFN, alpha_H)",
+        "trainable": [
+          "H_FFN",
+          "alpha_H"
+        ],
+        "frozen": [
+          "U",
+          "G1",
+          "G2",
+          "general_active",
+          "input_stem",
+          "norms",
+          "readout",
+          "S1_priv",
+          "S2_priv",
+          "S3_priv",
+          "S4_priv",
+          "S5_priv",
+          "S6_priv",
+          "D_lin_priv",
+          "D_vec_priv",
+          "V_FFN",
+          "alpha_V"
+        ]
+      }
+    }
+  }
+}

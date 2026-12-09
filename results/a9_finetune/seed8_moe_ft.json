@@ -1,0 +1,71 @@
+{
+  "arm": "moe_ft",
+  "backend": {
+    "checkpoint_sha256": "cf058078d39b03a0591232639d4990908b8bd2422c61a93b0cd67cd74d30ef33",
+    "epoch": 40,
+    "mask_sha256": "d802fd3364d5af748f482089ecc3d0a07011396be99923bd3b2ac0da9c4e76ec",
+    "parent_checkpoint": "phase1_general_seed8.pt",
+    "parent_checkpoint_sha256": "0d0961e35fcc7782b6b815c0bcf86cf5c59752577e80070a564b801f1a08451c"
+  },
+  "backend_lr": 0.001,
+  "backend_trainable_coordinates": 62082,
+  "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a9_finetune/seed8/moe_ft.pt",
+  "checkpoint_sha256": "31b7ca6ae59c75bcb655684b1ef1adeee1c666fbaddb20f36218911b960ddf3c",
+  "depths": {
+    "2": {
+      "fvu": 0.0041577520805243795,
+      "log10_fvu": -2.3811414104519386,
+      "r2": 0.9958422479194756
+    },
+    "3": {
+      "fvu": 0.004401574218506621,
+      "log10_fvu": -2.356391970755078,
+      "r2": 0.9955984257814934
+    },
+    "4": {
+      "fvu": 0.006858696008854803,
+      "log10_fvu": -2.16375844551629,
+      "r2": 0.9931413039911452
+    },
+    "6": {
+      "fvu": 0.015970250257130614,
+      "log10_fvu": -1.7966882783236762,
+      "r2": 0.9840297497428694
+    },
+    "8": {
+      "fvu": 0.013385641494587763,
+      "log10_fvu": -1.8733608108137116,
+      "r2": 0.9866143585054122
+    }
+  },
+  "device": "mps",
+  "epochs": 10,
+  "experiment_id": "bhna_v1_a9_incontext_finetune",
+  "final_train_loss": 0.0013485961677585996,
+  "finetune": true,
+  "k": 4,
+  "n_eval": 4000,
+  "n_train": 60000,
+  "op_accuracy": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 1.0,
+    "3": 0.9984999895095825,
+    "4": 0.9977499842643738,
+    "5": 0.0
+  },
+  "op_accuracy_mean": 0.832708328962326,
+  "per_op_r2": {
+    "0": 0.9996752525173503,
+    "1": 0.9997836133773497,
+    "2": 0.9997743687133461,
+    "3": 0.9996787630789105,
+    "4": 0.9951198841590596,
+    "5": 0.9949380916900387
+  },
+  "seed": 8,
+  "slope": 0.10235601471005057,
+  "tiny": false,
+  "updates": 14070,
+  "wall_time_s": 63.23125425000035
+}

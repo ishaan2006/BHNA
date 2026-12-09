@@ -1,0 +1,2 @@
+# IIA independent review
+Read-only review of commit 3cd9657 in /Users/ishaandixit/orca/workspaces/bhna/bhna-iia-impl against campaign/PREREG.md and DESIGN.md. Check the actual computation, counterfactual donor vs base ordering, percentile calibration and split independence, matrix/macro semantics, controls and adapter assumptions. Report specific issues with file:line and fixes via worker_done. No source edits.

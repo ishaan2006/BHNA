@@ -1,0 +1,513 @@
+{
+  "shape": {
+    "d_model": 64,
+    "layers": 2,
+    "train_samples": 60000,
+    "batch_size": 256,
+    "epochs": 40,
+    "optimizer": "AdamW",
+    "steps_per_epoch": 235,
+    "steps_per_run": 9400
+  },
+  "method": "50 warmup steps then 1000 measured steps/job; throughput is measured short-window rate, full-run projection is separately calculated as 9400/measured steps rate and explicitly not a measurement",
+  "conditions": [
+    {
+      "device": "cpu",
+      "concurrency": 1,
+      "threads_per_job": 1,
+      "steps_each": 1000,
+      "warmup_steps_each": 50,
+      "elapsed_s": 3.592327117919922,
+      "jobs_per_hour_measured": 1002.1359085150689,
+      "peak_rss_mb_per_job": [
+        292.109375
+      ],
+      "steps_per_s_each": [
+        565.3115640260535
+      ],
+      "swapins_delta_pages": 887,
+      "swapouts_delta_pages": 12876,
+      "swap_used_delta_mb": 193.17999999999938,
+      "swap_before": {
+        "vm_swapusage": "vm.swapusage: total = 9216.00M  used = 8067.38M  free = 1148.62M  (encrypted)",
+        "vm_stat": {
+          "Mach Virtual Memory Statistics": "(page size of 16384 bytes)",
+          "Pages free": "3704",
+          "Pages active": "202345",
+          "Pages inactive": "199279",
+          "Pages speculative": "1757",
+          "Pages throttled": "0",
+          "Pages wired down": "174218",
+          "Pages purgeable": "0",
+          "\"Translation faults\"": "809537046",
+          "Pages copy-on-write": "9538206",
+          "Pages zero filled": "324988074",
+          "Pages reactivated": "253726022",
+          "Pages purged": "23514406",
+          "File-backed pages": "112340",
+          "Anonymous pages": "291042",
+          "Pages stored in compressor": "1881708",
+          "Pages occupied by compressor": "425971",
+          "Decompressions": "300689560",
+          "Compressions": "316927180",
+          "Pageins": "17189595",
+          "Pageouts": "329565",
+          "Swapins": "996336",
+          "Swapouts": "1635263"
+        }
+      },
+      "swap_after": {
+        "vm_swapusage": "vm.swapusage: total = 9216.00M  used = 8260.56M  free = 955.44M  (encrypted)",
+        "vm_stat": {
+          "Mach Virtual Memory Statistics": "(page size of 16384 bytes)",
+          "Pages free": "21443",
+          "Pages active": "144588",
+          "Pages inactive": "147732",
+          "Pages speculative": "5457",
+          "Pages throttled": "0",
+          "Pages wired down": "231501",
+          "Pages purgeable": "2",
+          "\"Translation faults\"": "809863586",
+          "Pages copy-on-write": "9539393",
+          "Pages zero filled": "325074630",
+          "Pages reactivated": "253855833",
+          "Pages purged": "23518240",
+          "File-backed pages": "112472",
+          "Anonymous pages": "185305",
+          "Pages stored in compressor": "1966617",
+          "Pages occupied by compressor": "456316",
+          "Decompressions": "300888948",
+          "Compressions": "317219913",
+          "Pageins": "17194221",
+          "Pageouts": "329595",
+          "Swapins": "997223",
+          "Swapouts": "1648139"
+        }
+      },
+      "process_exit_codes": [
+        0
+      ]
+    },
+    {
+      "device": "mps",
+      "concurrency": 1,
+      "threads_per_job": 1,
+      "steps_each": 1000,
+      "warmup_steps_each": 50,
+      "elapsed_s": 6.734620809555054,
+      "jobs_per_hour_measured": 534.5512541541068,
+      "peak_rss_mb_per_job": [
+        435.4375
+      ],
+      "steps_per_s_each": [
+        213.59369358832538
+      ],
+      "swapins_delta_pages": 2333,
+      "swapouts_delta_pages": 0,
+      "swap_used_delta_mb": -40.0,
+      "swap_before": {
+        "vm_swapusage": "vm.swapusage: total = 9216.00M  used = 8260.56M  free = 955.44M  (encrypted)",
+        "vm_stat": {
+          "Mach Virtual Memory Statistics": "(page size of 16384 bytes)",
+          "Pages free": "21470",
+          "Pages active": "144754",
+          "Pages inactive": "147733",
+          "Pages speculative": "5456",
+          "Pages throttled": "0",
+          "Pages wired down": "231501",
+          "Pages purgeable": "2",
+          "\"Translation faults\"": "809864732",
+          "Pages copy-on-write": "9539630",
+          "Pages zero filled": "325074727",
+          "Pages reactivated": "253855833",
+          "Pages purged": "23518240",
+          "File-backed pages": "112472",
+          "Anonymous pages": "185471",
+          "Pages stored in compressor": "1966454",
+          "Pages occupied by compressor": "456248",
+          "Decompressions": "300889115",
+          "Compressions": "317219913",
+          "Pageins": "17194223",
+          "Pageouts": "329595",
+          "Swapins": "997223",
+          "Swapouts": "1648139"
+        }
+      },
+      "swap_after": {
+        "vm_swapusage": "vm.swapusage: total = 9216.00M  used = 8220.56M  free = 995.44M  (encrypted)",
+        "vm_stat": {
+          "Mach Virtual Memory Statistics": "(page size of 16384 bytes)",
+          "Pages free": "22979",
+          "Pages active": "181825",
+          "Pages inactive": "189487",
+          "Pages speculative": "2977",
+          "Pages throttled": "0",
+          "Pages wired down": "173878",
+          "Pages purgeable": "26",
+          "\"Translation faults\"": "810694532",
+          "Pages copy-on-write": "9543082",
+          "Pages zero filled": "325243622",
+          "Pages reactivated": "254052800",
+          "Pages purged": "23555645",
+          "File-backed pages": "122826",
+          "Anonymous pages": "251463",
+          "Pages stored in compressor": "1924092",
+          "Pages occupied by compressor": "436336",
+          "Decompressions": "301444287",
+          "Compressions": "317751174",
+          "Pageins": "17211008",
+          "Pageouts": "329807",
+          "Swapins": "999556",
+          "Swapouts": "1648139"
+        }
+      },
+      "process_exit_codes": [
+        0
+      ]
+    },
+    {
+      "device": "cpu",
+      "concurrency": 1,
+      "threads_per_job": 10,
+      "steps_each": 1000,
+      "warmup_steps_each": 50,
+      "elapsed_s": 7.549511909484863,
+      "jobs_per_hour_measured": 476.85201946328795,
+      "peak_rss_mb_per_job": [
+        300.671875
+      ],
+      "steps_per_s_each": [
+        160.06631227179628
+      ],
+      "swapins_delta_pages": 2623,
+      "swapouts_delta_pages": 75036,
+      "swap_used_delta_mb": 1140.6900000000005,
+      "swap_before": {
+        "vm_swapusage": "vm.swapusage: total = 9216.00M  used = 8220.56M  free = 995.44M  (encrypted)",
+        "vm_stat": {
+          "Mach Virtual Memory Statistics": "(page size of 16384 bytes)",
+          "Pages free": "21610",
+          "Pages active": "182169",
+          "Pages inactive": "189484",
+          "Pages speculative": "2981",
+          "Pages throttled": "0",
+          "Pages wired down": "174662",
+          "Pages purgeable": "26",
+          "\"Translation faults\"": "810696007",
+          "Pages copy-on-write": "9543320",
+          "Pages zero filled": "325243734",
+          "Pages reactivated": "254052800",
+          "Pages purged": "23555645",
+          "File-backed pages": "122831",
+          "Anonymous pages": "251803",
+          "Pages stored in compressor": "1922972",
+          "Pages occupied by compressor": "436172",
+          "Decompressions": "301445409",
+          "Compressions": "317751174",
+          "Pageins": "17211010",
+          "Pageouts": "329807",
+          "Swapins": "999560",
+          "Swapouts": "1648139"
+        }
+      },
+      "swap_after": {
+        "vm_swapusage": "vm.swapusage: total = 10240.00M  used = 9361.25M  free = 878.75M  (encrypted)",
+        "vm_stat": {
+          "Mach Virtual Memory Statistics": "(page size of 16384 bytes)",
+          "Pages free": "16461",
+          "Pages active": "148745",
+          "Pages inactive": "150953",
+          "Pages speculative": "7001",
+          "Pages throttled": "0",
+          "Pages wired down": "182768",
+          "Pages purgeable": "2",
+          "\"Translation faults\"": "812134004",
+          "Pages copy-on-write": "9585573",
+          "Pages zero filled": "325633619",
+          "Pages reactivated": "254586941",
+          "Pages purged": "23569229",
+          "File-backed pages": "118370",
+          "Anonymous pages": "188329",
+          "Pages stored in compressor": "2181417",
+          "Pages occupied by compressor": "501486",
+          "Decompressions": "301839320",
+          "Compressions": "318429085",
+          "Pageins": "17228597",
+          "Pageouts": "330050",
+          "Swapins": "1002183",
+          "Swapouts": "1723175"
+        }
+      },
+      "process_exit_codes": [
+        0
+      ]
+    },
+    {
+      "device": "cpu",
+      "concurrency": 2,
+      "threads_per_job": 5,
+      "steps_each": 1000,
+      "warmup_steps_each": 50,
+      "elapsed_s": 3.6493732929229736,
+      "jobs_per_hour_measured": 1972.9414949034015,
+      "peak_rss_mb_per_job": [
+        279.8125,
+        286.515625
+      ],
+      "steps_per_s_each": [
+        494.18294170763704,
+        493.88911004077926
+      ],
+      "swapins_delta_pages": 3391,
+      "swapouts_delta_pages": 16344,
+      "swap_used_delta_mb": 207.11999999999898,
+      "swap_before": {
+        "vm_swapusage": "vm.swapusage: total = 10240.00M  used = 9361.44M  free = 878.56M  (encrypted)",
+        "vm_stat": {
+          "Mach Virtual Memory Statistics": "(page size of 16384 bytes)",
+          "Pages free": "15312",
+          "Pages active": "149658",
+          "Pages inactive": "150953",
+          "Pages speculative": "7007",
+          "Pages throttled": "0",
+          "Pages wired down": "182768",
+          "Pages purgeable": "2",
+          "\"Translation faults\"": "812136626",
+          "Pages copy-on-write": "9585813",
+          "Pages zero filled": "325633809",
+          "Pages reactivated": "254586941",
+          "Pages purged": "23569229",
+          "File-backed pages": "118378",
+          "Anonymous pages": "189240",
+          "Pages stored in compressor": "2180572",
+          "Pages occupied by compressor": "501107",
+          "Decompressions": "301840169",
+          "Compressions": "318429085",
+          "Pageins": "17228600",
+          "Pageouts": "330050",
+          "Swapins": "1002183",
+          "Swapouts": "1723187"
+        }
+      },
+      "swap_after": {
+        "vm_swapusage": "vm.swapusage: total = 10240.00M  used = 9568.56M  free = 671.44M  (encrypted)",
+        "vm_stat": {
+          "Mach Virtual Memory Statistics": "(page size of 16384 bytes)",
+          "Pages free": "31944",
+          "Pages active": "148045",
+          "Pages inactive": "170799",
+          "Pages speculative": "1494",
+          "Pages throttled": "0",
+          "Pages wired down": "183365",
+          "Pages purgeable": "2",
+          "\"Translation faults\"": "812782408",
+          "Pages copy-on-write": "9592016",
+          "Pages zero filled": "325704415",
+          "Pages reactivated": "254768355",
+          "Pages purged": "23573315",
+          "File-backed pages": "112074",
+          "Anonymous pages": "208264",
+          "Pages stored in compressor": "2156483",
+          "Pages occupied by compressor": "471320",
+          "Decompressions": "302257227",
+          "Compressions": "318845161",
+          "Pageins": "17229497",
+          "Pageouts": "330141",
+          "Swapins": "1005574",
+          "Swapouts": "1739531"
+        }
+      },
+      "process_exit_codes": [
+        0,
+        0
+      ]
+    },
+    {
+      "device": "cpu",
+      "concurrency": 4,
+      "threads_per_job": 2,
+      "steps_each": 1000,
+      "warmup_steps_each": 50,
+      "elapsed_s": 6.228703260421753,
+      "jobs_per_hour_measured": 2311.8776730784507,
+      "peak_rss_mb_per_job": [
+        265.5625,
+        273.671875,
+        257.328125,
+        259.90625
+      ],
+      "steps_per_s_each": [
+        245.47165399180415,
+        248.94661866688025,
+        242.9173621960743,
+        244.19538414539414
+      ],
+      "swapins_delta_pages": 14929,
+      "swapouts_delta_pages": 56820,
+      "swap_used_delta_mb": 658.4400000000005,
+      "swap_before": {
+        "vm_swapusage": "vm.swapusage: total = 10240.00M  used = 9568.56M  free = 671.44M  (encrypted)",
+        "vm_stat": {
+          "Mach Virtual Memory Statistics": "(page size of 16384 bytes)",
+          "Pages free": "31789",
+          "Pages active": "148577",
+          "Pages inactive": "170800",
+          "Pages speculative": "1493",
+          "Pages throttled": "0",
+          "Pages wired down": "183365",
+          "Pages purgeable": "2",
+          "\"Translation faults\"": "812784035",
+          "Pages copy-on-write": "9592258",
+          "Pages zero filled": "325704529",
+          "Pages reactivated": "254768355",
+          "Pages purged": "23573315",
+          "File-backed pages": "112074",
+          "Anonymous pages": "208796",
+          "Pages stored in compressor": "2155953",
+          "Pages occupied by compressor": "471206",
+          "Decompressions": "302257761",
+          "Compressions": "318845161",
+          "Pageins": "17229499",
+          "Pageouts": "330141",
+          "Swapins": "1005574",
+          "Swapouts": "1739531"
+        }
+      },
+      "swap_after": {
+        "vm_swapusage": "vm.swapusage: total = 11264.00M  used = 10227.00M  free = 1037.00M  (encrypted)",
+        "vm_stat": {
+          "Mach Virtual Memory Statistics": "(page size of 16384 bytes)",
+          "Pages free": "47041",
+          "Pages active": "132977",
+          "Pages inactive": "151996",
+          "Pages speculative": "6318",
+          "Pages throttled": "0",
+          "Pages wired down": "220225",
+          "Pages purgeable": "26",
+          "\"Translation faults\"": "814069289",
+          "Pages copy-on-write": "9600142",
+          "Pages zero filled": "325870777",
+          "Pages reactivated": "255139790",
+          "Pages purged": "23586243",
+          "File-backed pages": "112685",
+          "Anonymous pages": "178606",
+          "Pages stored in compressor": "2187889",
+          "Pages occupied by compressor": "448969",
+          "Decompressions": "303014273",
+          "Compressions": "319649378",
+          "Pageins": "17236343",
+          "Pageouts": "330504",
+          "Swapins": "1020503",
+          "Swapouts": "1796351"
+        }
+      },
+      "process_exit_codes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "device": "cpu",
+      "concurrency": 8,
+      "threads_per_job": 1,
+      "steps_each": 1000,
+      "warmup_steps_each": 50,
+      "elapsed_s": 9.96437692642212,
+      "jobs_per_hour_measured": 2890.2961231456684,
+      "peak_rss_mb_per_job": [
+        251.265625,
+        251.15625,
+        250.0625,
+        250.984375,
+        250.234375,
+        250.59375,
+        255.25,
+        250.765625
+      ],
+      "steps_per_s_each": [
+        179.91521991116687,
+        179.47684518725268,
+        182.23711871207016,
+        182.54995821895739,
+        180.49432837984034,
+        184.76901436563188,
+        182.15173197596772,
+        182.0065917328309
+      ],
+      "swapins_delta_pages": 28781,
+      "swapouts_delta_pages": 37724,
+      "swap_used_delta_mb": 141.4400000000005,
+      "swap_before": {
+        "vm_swapusage": "vm.swapusage: total = 11264.00M  used = 10227.00M  free = 1037.00M  (encrypted)",
+        "vm_stat": {
+          "Mach Virtual Memory Statistics": "(page size of 16384 bytes)",
+          "Pages free": "45453",
+          "Pages active": "135307",
+          "Pages inactive": "151997",
+          "Pages speculative": "6318",
+          "Pages throttled": "0",
+          "Pages wired down": "220225",
+          "Pages purgeable": "26",
+          "\"Translation faults\"": "814072790",
+          "Pages copy-on-write": "9600382",
+          "Pages zero filled": "325870874",
+          "Pages reactivated": "255139790",
+          "Pages purged": "23586243",
+          "File-backed pages": "112686",
+          "Anonymous pages": "180936",
+          "Pages stored in compressor": "2185565",
+          "Pages occupied by compressor": "448232",
+          "Decompressions": "303016602",
+          "Compressions": "319649378",
+          "Pageins": "17236345",
+          "Pageouts": "330504",
+          "Swapins": "1020515",
+          "Swapouts": "1796351"
+        }
+      },
+      "swap_after": {
+        "vm_swapusage": "vm.swapusage: total = 11264.00M  used = 10368.44M  free = 895.56M  (encrypted)",
+        "vm_stat": {
+          "Mach Virtual Memory Statistics": "(page size of 16384 bytes)",
+          "Pages free": "117152",
+          "Pages active": "84734",
+          "Pages inactive": "171910",
+          "Pages speculative": "4633",
+          "Pages throttled": "0",
+          "Pages wired down": "177216",
+          "Pages purgeable": "2",
+          "\"Translation faults\"": "815402862",
+          "Pages copy-on-write": "9614560",
+          "Pages zero filled": "326131977",
+          "Pages reactivated": "255567277",
+          "Pages purged": "23620938",
+          "File-backed pages": "113033",
+          "Anonymous pages": "148244",
+          "Pages stored in compressor": "2239917",
+          "Pages occupied by compressor": "451999",
+          "Decompressions": "303668004",
+          "Compressions": "320398267",
+          "Pageins": "17248398",
+          "Pageouts": "330984",
+          "Swapins": "1049296",
+          "Swapouts": "1834075"
+        }
+      },
+      "process_exit_codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "selected_cpu_no_swap": null,
+  "projected_full_job_hours": {},
+  "selection_rule": "Fastest CPU concurrency with zero swapouts and no increase in sysctl vm.swapusage used MB; small swapin counts can be background reclaim activity."
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "seed": 5,
+    "method": "activation",
+    "checkpoint": "checkpoints/rep_phase1/phase1_general_seed5.pt",
+    "checkpoint_sha256": "77fe5fea62696a3f0d8e2eb30a8d43d3babac62652ae112414d5a3850b49d7b8",
+    "mask_path": "results/rep/e1/mask_seed5_activation.pt",
+    "mask_sha256": "70af40b5e0209a0d04b42b0a8d4422b93d72276d3810a1fb7ab57a22fecb2092",
+    "op_scores": {
+      "0": {
+        "r2": 0.9606330344724399,
+        "full_general_r2": 0.999297143812961
+      },
+      "1": {
+        "r2": 0.9743738951052144,
+        "full_general_r2": 0.9994914223747131
+      },
+      "2": {
+        "r2": 0.9566781729716887,
+        "full_general_r2": 0.9995191794054054
+      },
+      "3": {
+        "r2": 0.9416762606512544,
+        "full_general_r2": 0.9996545074002239
+      },
+      "4": {
+        "r2": 0.8569313332690986,
+        "full_general_r2": 0.9945849450754665
+      },
+      "5": {
+        "r2": 0.8087103466147787,
+        "full_general_r2": 0.9894686212160313
+      }
+    },
+    "retention": 0.9165005071807458
+  },
+  {
+    "seed": 6,
+    "method": "activation",
+    "checkpoint": "checkpoints/rep_phase1/phase1_general_seed6.pt",
+    "checkpoint_sha256": "ffe9cad75fd9dd8772f189af357ffbdb9e2a7d35b3a9b667edcbc3cef8b490d9",
+    "mask_path": "results/rep/e1/mask_seed6_activation.pt",
+    "mask_sha256": "08ceb16a2265791629275c09805ecacc89d71cfa9e90700e731b42bf28f1e64e",
+    "op_scores": {
+      "0": {
+        "r2": 0.941785781456209,
+        "full_general_r2": 0.9988377955688295
+      },
+      "1": {
+        "r2": 0.9690098417273264,
+        "full_general_r2": 0.9995432715967287
+      },
+      "2": {
+        "r2": 0.9781909999910056,
+        "full_general_r2": 0.9993445055371635
+      },
+      "3": {
+        "r2": 0.963966712698471,
+        "full_general_r2": 0.9995588650258415
+      },
+      "4": {
+        "r2": 0.8796412556534462,
+        "full_general_r2": 0.9956723909606192
+      },
+      "5": {
+        "r2": 0.7180467689676371,
+        "full_general_r2": 0.9950295561023631
+      }
+    },
+    "retention": 0.9084402267490158
+  },
+  {
+    "seed": 7,
+    "method": "activation",
+    "checkpoint": "checkpoints/rep_phase1/phase1_general_seed7.pt",
+    "checkpoint_sha256": "6f6983ded59fb964c9d3a154c9b22ca619e710b1b39f1cae99c260200f4512c5",
+    "mask_path": "results/rep/e1/mask_seed7_activation.pt",
+    "mask_sha256": "839d2f5966a57f78b8e44646b73272865134384b3a49e516759a386a4a605756",
+    "op_scores": {
+      "0": {
+        "r2": 0.9037154763031156,
+        "full_general_r2": 0.9989360439582986
+      },
+      "1": {
+        "r2": 0.958655566286391,
+        "full_general_r2": 0.9994364749230191
+      },
+      "2": {
+        "r2": 0.9767808674110756,
+        "full_general_r2": 0.9994157929592569
+      },
+      "3": {
+        "r2": 0.9630956760380489,
+        "full_general_r2": 0.9996067969676697
+      },
+      "4": {
+        "r2": 0.9415492129171821,
+        "full_general_r2": 0.9971099343976312
+      },
+      "5": {
+        "r2": 0.817675398759105,
+        "full_general_r2": 0.9944719760027878
+      }
+    },
+    "retention": 0.9269120329524864
+  },
+  {
+    "seed": 8,
+    "method": "activation",
+    "checkpoint": "checkpoints/rep_phase1/phase1_general_seed8.pt",
+    "checkpoint_sha256": "0d0961e35fcc7782b6b815c0bcf86cf5c59752577e80070a564b801f1a08451c",
+    "mask_path": "results/rep/e1/mask_seed8_activation.pt",
+    "mask_sha256": "d802fd3364d5af748f482089ecc3d0a07011396be99923bd3b2ac0da9c4e76ec",
+    "op_scores": {
+      "0": {
+        "r2": 0.9255985790027061,
+        "full_general_r2": 0.9990379505114774
+      },
+      "1": {
+        "r2": 0.9689488794257393,
+        "full_general_r2": 0.9993913863987828
+      },
+      "2": {
+        "r2": 0.93999995455509,
+        "full_general_r2": 0.9996270428015901
+      },
+      "3": {
+        "r2": 0.9697604181037001,
+        "full_general_r2": 0.9995876297529641
+      },
+      "4": {
+        "r2": 0.8987161677055089,
+        "full_general_r2": 0.9950609702863041
+      },
+      "5": {
+        "r2": 0.8075099333939749,
+        "full_general_r2": 0.9950804042134028
+      }
+    },
+    "retention": 0.91842232203112
+  },
+  {
+    "seed": 9,
+    "method": "activation",
+    "checkpoint": "checkpoints/rep_phase1/phase1_general_seed9.pt",
+    "checkpoint_sha256": "f89e97c71ea97c5c45d7a494b2caba37ccf2ec1b830d8ef9836f52ba21856063",
+    "mask_path": "results/rep/e1/mask_seed9_activation.pt",
+    "mask_sha256": "22bca55ca45693530be2eefb38bfd811f24d3abdf05e92c5969ea449cf4e8a60",
+    "op_scores": {
+      "0": {
+        "r2": 0.9023728500320864,
+        "full_general_r2": 0.9990182339751605
+      },
+      "1": {
+        "r2": 0.913798269004529,
+        "full_general_r2": 0.9995271953723749
+      },
+      "2": {
+        "r2": 0.9540121476335015,
+        "full_general_r2": 0.9994606934710769
+      },
+      "3": {
+        "r2": 0.9690206449257595,
+        "full_general_r2": 0.9995679867166651
+      },
+      "4": {
+        "r2": 0.8672861064984594,
+        "full_general_r2": 0.9953214551840077
+      },
+      "5": {
+        "r2": 0.7106311851384272,
+        "full_general_r2": 0.9890938724955283
+      }
+    },
+    "retention": 0.8861868672054606
+  }
+]

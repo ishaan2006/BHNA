@@ -1,0 +1,50 @@
+{
+  "amendment": "A3",
+  "arm": "dense_A",
+  "arm_index": null,
+  "atomic": {
+    "0": 0.9998948157064927,
+    "1": 0.9999476829170482,
+    "2": 0.9999511346716116,
+    "3": 0.9999576684722001,
+    "4": 0.9995973142298633
+  },
+  "chains": null,
+  "checkpoints": [
+    {
+      "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a3_late_op/seed0/dense_A.pt",
+      "sha256": "41b219bfde60fc7cebbced961984f1891d83a91de087cfebc1ae5c010e55191c"
+    }
+  ],
+  "device": "mps",
+  "experiment_id": "bhna_v1_a3_late_op",
+  "git_sha": "e79e4ea",
+  "mask_sha256": "de48b6a3e3c1556f103529829c1cc40a8ef25552e0a62425cb448b669aa82b04",
+  "old_mean_log10_fvu": -4.067754907398358,
+  "parent": {
+    "checkpoint": "phase1_general_seed0.pt",
+    "sha256": "c6565ad8e4982f80536bf83375dbdd9fd67e89dfb887d2b2ebd8799af839efad"
+  },
+  "seed": 0,
+  "train": {
+    "active_end": 360,
+    "final_train_loss": 9.734023059142195e-05,
+    "gated": false,
+    "rows": {
+      "n": 300000,
+      "ops": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "shuffle_offset": 86000,
+    "trainable": [
+      160,
+      360
+    ],
+    "updates": 46880
+  }
+}

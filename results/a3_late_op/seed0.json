@@ -1,0 +1,535 @@
+{
+  "amendment": "A3",
+  "arms": {
+    "dense_A": {
+      "atomic": {
+        "0": 0.9998948157064927,
+        "1": 0.9999476829170482,
+        "2": 0.9999511346716116,
+        "3": 0.9999576684722001,
+        "4": 0.9995973142298633
+      },
+      "chains": null,
+      "checkpoints": [
+        {
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a3_late_op/seed0/dense_A.pt",
+          "sha256": "41b219bfde60fc7cebbced961984f1891d83a91de087cfebc1ae5c010e55191c"
+        }
+      ],
+      "final_train_loss": 9.734023059142195e-05,
+      "lambda": null,
+      "old_mean_log10_fvu": -4.067754907398358,
+      "updates": 46880
+    },
+    "dense_joint": {
+      "atomic": {
+        "0": 0.9998063902196962,
+        "1": 0.9999098977851906,
+        "2": 0.9999086889418292,
+        "3": 0.9999276815041384,
+        "4": 0.9996076979346348,
+        "5": 0.9992672266757863
+      },
+      "chains": {
+        "2": {
+          "fvu": 0.0005569703949178662,
+          "log10_fvu": -3.2541678886063585,
+          "r2": 0.9994430296050821
+        },
+        "3": {
+          "fvu": 0.0007394439058060476,
+          "log10_fvu": -3.131094765984742,
+          "r2": 0.999260556094194
+        },
+        "4": {
+          "fvu": 0.0010648002429718417,
+          "log10_fvu": -2.972731858433721,
+          "r2": 0.9989351997570282
+        },
+        "6": {
+          "fvu": 0.0017352465097859593,
+          "log10_fvu": -2.760638820449431,
+          "r2": 0.998264753490214
+        },
+        "8": {
+          "fvu": 0.003072023781344191,
+          "log10_fvu": -2.5125754266396862,
+          "r2": 0.9969279762186558
+        }
+      },
+      "checkpoints": [
+        {
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a2_dense/seed0/ep40.pt",
+          "sha256": "6b7702f3d78eb099fbff64c4011402bf366512adfd0d5d31a317519b6a9dbc35"
+        }
+      ],
+      "final_train_loss": null,
+      "lambda": null,
+      "old_mean_log10_fvu": -3.8689887772577114,
+      "updates": 56280
+    },
+    "ewc": {
+      "atomic": {
+        "0": 0.9784208825346936,
+        "1": 0.9849874677072225,
+        "2": 0.9927733988267431,
+        "3": 0.9859724763339791,
+        "4": 0.9488129098971646,
+        "5": 0.9994830269780237
+      },
+      "chains": {
+        "2": {
+          "fvu": 0.03447110979608725,
+          "log10_fvu": -1.4625447342724118,
+          "r2": 0.9655288902039127
+        },
+        "3": {
+          "fvu": 0.05296478115272629,
+          "log10_fvu": -1.276012817856058,
+          "r2": 0.9470352188472737
+        },
+        "4": {
+          "fvu": 0.07671865318980609,
+          "log10_fvu": -1.1150990298906969,
+          "r2": 0.9232813468101939
+        },
+        "6": {
+          "fvu": 0.1265412418114722,
+          "log10_fvu": -0.8977679079105063,
+          "r2": 0.8734587581885278
+        },
+        "8": {
+          "fvu": 0.17690538012792056,
+          "log10_fvu": -0.7522589589255668,
+          "r2": 0.8230946198720794
+        }
+      },
+      "checkpoints": [
+        {
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a3_late_op/seed0/ewc.pt",
+          "sha256": "7783d6724c73070466849f840658c51d261b49ad27174ca1a3409841be552647"
+        }
+      ],
+      "final_train_loss": 0.00040968352485388674,
+      "lambda": {
+        "rule": "best mean validation atomic R^2 over six ops; ties go to the smaller lambda",
+        "selected": 1000.0,
+        "sweep": {
+          "10": {
+            "final_train_loss": 0.0002855023754354408,
+            "updates": 9400,
+            "val_mean_r2": 0.9487610184929842
+          },
+          "100": {
+            "final_train_loss": 0.0003016038129646133,
+            "updates": 9400,
+            "val_mean_r2": 0.9679226362574175
+          },
+          "1000": {
+            "final_train_loss": 0.00040968352485388674,
+            "updates": 9400,
+            "val_mean_r2": 0.9817171040038813
+          },
+          "10000": {
+            "final_train_loss": 0.0006297212047007015,
+            "updates": 9400,
+            "val_mean_r2": 0.9769446248903432
+          }
+        },
+        "sweep_updates_total": 37600
+      },
+      "old_mean_log10_fvu": -1.7548873655249964,
+      "updates": 9400
+    },
+    "gated": {
+      "atomic": {
+        "0": 0.9998948157064927,
+        "1": 0.9999476829170482,
+        "2": 0.9999511346716116,
+        "3": 0.9999576684722001,
+        "4": 0.9995973142298633,
+        "5": 0.9988983878789157
+      },
+      "chains": {
+        "2": {
+          "fvu": 0.000646341655545779,
+          "log10_fvu": -3.1895378536847834,
+          "r2": 0.9993536583444542
+        },
+        "3": {
+          "fvu": 0.0007595562371999209,
+          "log10_fvu": -3.119440065643949,
+          "r2": 0.9992404437628001
+        },
+        "4": {
+          "fvu": 0.0011884297933829613,
+          "log10_fvu": -2.9250264691709424,
+          "r2": 0.998811570206617
+        },
+        "6": {
+          "fvu": 0.0017171664214991056,
+          "log10_fvu": -2.765187612564035,
+          "r2": 0.9982828335785009
+        },
+        "8": {
+          "fvu": 0.0032324735374863467,
+          "log10_fvu": -2.4904650217671964,
+          "r2": 0.9967675264625137
+        }
+      },
+      "checkpoints": [
+        {
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a3_late_op/seed0/gated.pt",
+          "sha256": "846e2c00f25353fb31d694ead0138e0fced9bbdca6a3442d7c0f24c4f434d01d"
+        }
+      ],
+      "final_train_loss": 0.001022875875710173,
+      "lambda": null,
+      "old_mean_log10_fvu": -4.067754907398358,
+      "updates": 9400
+    },
+    "naive_all": {
+      "atomic": {
+        "0": 0.9382348429533468,
+        "1": 0.8131134900981666,
+        "2": 0.9775066450293555,
+        "3": 0.7420967847814743,
+        "4": 0.8792751340733451,
+        "5": 0.9995994106862168
+      },
+      "chains": {
+        "2": {
+          "fvu": 0.2264204396983549,
+          "log10_fvu": -0.6450843705600715,
+          "r2": 0.7735795603016451
+        },
+        "3": {
+          "fvu": 0.3548161196888997,
+          "log10_fvu": -0.44999665791327587,
+          "r2": 0.6451838803111003
+        },
+        "4": {
+          "fvu": 0.47031940247311677,
+          "log10_fvu": -0.3276071045769119,
+          "r2": 0.5296805975268832
+        },
+        "6": {
+          "fvu": 0.9810273919268587,
+          "log10_fvu": -0.008318866221884814,
+          "r2": 0.018972608073141273
+        },
+        "8": {
+          "fvu": 1.2343009361476909,
+          "log10_fvu": 0.09142105838006252,
+          "r2": -0.23430093614769087
+        }
+      },
+      "checkpoints": [
+        {
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a3_late_op/seed0/naive_all.pt",
+          "sha256": "31f2f4237b19ee4bfaaa4ad0f85a5c83ec173859f62ed6f7f1194c27fe76268f"
+        }
+      ],
+      "final_train_loss": 0.0002935757942279761,
+      "lambda": null,
+      "old_mean_log10_fvu": -1.0184741542352143,
+      "updates": 9400
+    },
+    "naive_new": {
+      "atomic": {
+        "0": 0.8474850371033295,
+        "1": 0.9614599845919474,
+        "2": 0.9774818387203588,
+        "3": 0.9564559329724098,
+        "4": 0.9086695329527478,
+        "5": 0.9989425527337022
+      },
+      "chains": {
+        "2": {
+          "fvu": 0.10887257524429694,
+          "log10_fvu": -0.9630815042666988,
+          "r2": 0.8911274247557031
+        },
+        "3": {
+          "fvu": 0.18043546490542295,
+          "log10_fvu": -0.74367809706591,
+          "r2": 0.819564535094577
+        },
+        "4": {
+          "fvu": 0.24950921543903037,
+          "log10_fvu": -0.6029134093976699,
+          "r2": 0.7504907845609696
+        },
+        "6": {
+          "fvu": 0.39256608103748336,
+          "log10_fvu": -0.4060872275445439,
+          "r2": 0.6074339189625166
+        },
+        "8": {
+          "fvu": 0.5546836980631077,
+          "log10_fvu": -0.2559545976785334,
+          "r2": 0.4453163019368923
+        }
+      },
+      "checkpoints": [
+        {
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a3_late_op/seed0/naive_new.pt",
+          "sha256": "410049933550771b94b69565b1e7aa5b3c7a09541f4b7a25cc6167d865b47661"
+        }
+      ],
+      "final_train_loss": 0.0010188170483316037,
+      "lambda": null,
+      "old_mean_log10_fvu": -1.2557396137887755,
+      "updates": 9400
+    },
+    "replay1": {
+      "atomic": {
+        "0": 0.9984430547217055,
+        "1": 0.9992507293696172,
+        "2": 0.9994255314967796,
+        "3": 0.999594871629529,
+        "4": 0.9965844608675124,
+        "5": 0.9995920149615969
+      },
+      "chains": {
+        "2": {
+          "fvu": 0.002272256358119229,
+          "log10_fvu": -2.6435426726811415,
+          "r2": 0.9977277436418808
+        },
+        "3": {
+          "fvu": 0.003318187102679615,
+          "log10_fvu": -2.479099129049957,
+          "r2": 0.9966818128973204
+        },
+        "4": {
+          "fvu": 0.004845244925810066,
+          "log10_fvu": -2.3146842645906656,
+          "r2": 0.9951547550741899
+        },
+        "6": {
+          "fvu": 0.006629149636934839,
+          "log10_fvu": -2.1785421777298484,
+          "r2": 0.9933708503630652
+        },
+        "8": {
+          "fvu": 0.010281408894204924,
+          "log10_fvu": -1.9879473685067663,
+          "r2": 0.9897185911057951
+        }
+      },
+      "checkpoints": [
+        {
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a3_late_op/seed0/replay1.pt",
+          "sha256": "2bf1c9449ffccebf5006499547c801db4f5ec5df4505b1de381f7b16cb27ec18"
+        }
+      ],
+      "final_train_loss": 0.00032627066557987515,
+      "lambda": null,
+      "old_mean_log10_fvu": -3.006553959326385,
+      "updates": 9880
+    },
+    "replay5": {
+      "atomic": {
+        "0": 0.9994385525379765,
+        "1": 0.9997154960453322,
+        "2": 0.9997577221053283,
+        "3": 0.9998228249577271,
+        "4": 0.9988217388613282,
+        "5": 0.9995633469292542
+      },
+      "chains": {
+        "2": {
+          "fvu": 0.0009646916980873277,
+          "log10_fvu": -3.015611458897085,
+          "r2": 0.9990353083019127
+        },
+        "3": {
+          "fvu": 0.00128697176267778,
+          "log10_fvu": -2.890430981804049,
+          "r2": 0.9987130282373222
+        },
+        "4": {
+          "fvu": 0.001919266122073493,
+          "log10_fvu": -2.716864802578274,
+          "r2": 0.9980807338779265
+        },
+        "6": {
+          "fvu": 0.003077859050212406,
+          "log10_fvu": -2.5117512724566486,
+          "r2": 0.9969221409497876
+        },
+        "8": {
+          "fvu": 0.004591360304220915,
+          "log10_fvu": -2.3380586249000594,
+          "r2": 0.9954086396957791
+        }
+      },
+      "checkpoints": [
+        {
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a3_late_op/seed0/replay5.pt",
+          "sha256": "2bdd3bd9c5ce88b9ccf0f0b66ddd6f1cc952fac10736ff5837419e3a38ef58fe"
+        }
+      ],
+      "final_train_loss": 0.00033828906554795495,
+      "lambda": null,
+      "old_mean_log10_fvu": -3.4185289358494044,
+      "updates": 11720
+    },
+    "spec": {
+      "atomic": {
+        "0": 0.9999099009497342,
+        "1": 0.999984199103567,
+        "2": 0.9999803707211893,
+        "3": 0.9999901289316607,
+        "4": 0.9992912479072394,
+        "5": 0.9983432798421729
+      },
+      "chains": {
+        "2": {
+          "fvu": 0.0009429409964878399,
+          "log10_fvu": -3.0255154819195673,
+          "r2": 0.9990570590035122
+        },
+        "3": {
+          "fvu": 0.0011493916983803532,
+          "log10_fvu": -2.9395319439350716,
+          "r2": 0.9988506083016196
+        },
+        "4": {
+          "fvu": 0.0017241275554688018,
+          "log10_fvu": -2.763430607080336,
+          "r2": 0.9982758724445312
+        },
+        "6": {
+          "fvu": 0.002618647220185677,
+          "log10_fvu": -2.581923005067072,
+          "r2": 0.9973813527798143
+        },
+        "8": {
+          "fvu": 0.004251923759993836,
+          "log10_fvu": -2.371414531286752,
+          "r2": 0.9957480762400062
+        }
+      },
+      "checkpoints": [
+        {
+          "op": 0,
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3/seed0/op0/ep40.pt",
+          "sha256": "92c51bbaa6dc70ebcde0efc4154a77a1defe5c27a6bb4bbd32d30d1dbadaf98b"
+        },
+        {
+          "op": 1,
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3/seed0/op1/ep40.pt",
+          "sha256": "0667624b1df7315e51af9b6df4033c5a8a35a88e118737790d2fd093188728d5"
+        },
+        {
+          "op": 2,
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3/seed0/op2/ep40.pt",
+          "sha256": "f25f58d6622920b4889d828d305232b8c504312e12d3e1446c2078909079db05"
+        },
+        {
+          "op": 3,
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3/seed0/op3/ep40.pt",
+          "sha256": "a856ae3c335a39e9a327aa7cf358dcdb7d38418795cc305ff817fdfbe1eaa11f"
+        },
+        {
+          "op": 4,
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3/seed0/op4/ep40.pt",
+          "sha256": "28f5d7e008a2b464198279de551a0fe9934d51b4bf8d0d36b36a1cc6baaee96e"
+        },
+        {
+          "op": 5,
+          "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3/seed0/op5/ep40.pt",
+          "sha256": "2bf0bd3320fd1e9790cd01b2141a0e1dd0af9e9d94faad27240d63de7ac52b9b"
+        }
+      ],
+      "final_train_loss": null,
+      "lambda": null,
+      "old_mean_log10_fvu": -4.341767040761366,
+      "updates": 56400
+    }
+  },
+  "crosschecks": {
+    "dense_joint_vs_a2": {
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "6": 0.0,
+      "8": 0.0
+    },
+    "spec_vs_a1": {
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "6": 0.0,
+      "8": 0.0
+    }
+  },
+  "device": "mps",
+  "experiment_id": "bhna_v1_a3_late_op",
+  "generator": {
+    "amendment": "A1",
+    "depth2": {
+      "generator_seed": "seed*1_000_003+90_100",
+      "pairs": "get_cyclic_splits((1,))[1] (24 held-out ordered pairs, pair-major)",
+      "rows_per_pair": 250
+    },
+    "depth_gt2": {
+      "chains_per_depth": 2000,
+      "draw_order": [
+        "ops",
+        "x",
+        "params_per_step_in_step_order"
+      ],
+      "generator_seed": "seed*1_000_003+90_000+d",
+      "ops": "uniform over 0..5, no two consecutive equal; first op uniform, then op_k = (op_{k-1} + u_k) mod 6 with u_k uniform on 1..5"
+    },
+    "depths": [
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "metric": "log10 FVU, FVU = max(1 - compute_r2(y, pred), 1e-12)",
+    "params": "_sample_params(n, 4, 0.25, g) per step, in step order",
+    "slope": "OLS slope of log10 FVU on depth over DEPTHS",
+    "teacher_forcing": false,
+    "x": "randn(n, 4) ~ N(0, I_4)"
+  },
+  "git_sha": "e79e4ea",
+  "lambda": {
+    "rule": "best mean validation atomic R^2 over six ops; ties go to the smaller lambda",
+    "selected": 1000.0,
+    "sweep": {
+      "10": {
+        "final_train_loss": 0.0002855023754354408,
+        "updates": 9400,
+        "val_mean_r2": 0.9487610184929842
+      },
+      "100": {
+        "final_train_loss": 0.0003016038129646133,
+        "updates": 9400,
+        "val_mean_r2": 0.9679226362574175
+      },
+      "1000": {
+        "final_train_loss": 0.00040968352485388674,
+        "updates": 9400,
+        "val_mean_r2": 0.9817171040038813
+      },
+      "10000": {
+        "final_train_loss": 0.0006297212047007015,
+        "updates": 9400,
+        "val_mean_r2": 0.9769446248903432
+      }
+    },
+    "sweep_updates_total": 37600
+  },
+  "mask_sha256": "de48b6a3e3c1556f103529829c1cc40a8ef25552e0a62425cb448b669aa82b04",
+  "parent": {
+    "checkpoint": "phase1_general_seed0.pt",
+    "sha256": "c6565ad8e4982f80536bf83375dbdd9fd67e89dfb887d2b2ebd8799af839efad"
+  },
+  "seed": 0
+}

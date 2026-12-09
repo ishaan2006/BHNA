@@ -1,0 +1,4 @@
+# S0-AUDIT
+Read-only independent audit of tests/e2e against M5 claims, tier coverage, checkpoint use, vacuous or skipped checks. Report concrete file:line findings; coordinator is already running entire suite, avoid duplicating.
+
+Read ORCA_BHNA_COORDINATOR_PROMPT.md sections 2, 3, 5 and 6. Use /Users/ishaandixit/interesting_project/.venv/bin/python and pytest with PYTHONPATH set to your worktree root. First print bhna.__file__ to verify local imports. Phase 1 checkpoints under /Users/ishaandixit/interesting_project/bhna/checkpoints are read-only. Work only in the files named above. Producers commit code separately from results on the Orca child branch. Run focused checks and report commit, commands, exit codes, evidence paths and any open issues via worker_done. Nonzero test exit fails the task. Ask coordinator via Orca for dependencies; only coordinator installs packages.

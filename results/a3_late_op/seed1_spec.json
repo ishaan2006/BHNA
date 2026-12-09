@@ -1,0 +1,95 @@
+{
+  "amendment": "A3",
+  "arm": "spec",
+  "arm_index": null,
+  "atomic": {
+    "0": 0.9998937555628141,
+    "1": 0.9999838962866099,
+    "2": 0.999983744381458,
+    "3": 0.9999887622216141,
+    "4": 0.9991909173600234,
+    "5": 0.9981523986818369
+  },
+  "chains": {
+    "2": {
+      "fvu": 0.001236064357914013,
+      "log10_fvu": -2.907958916335173,
+      "r2": 0.998763935642086
+    },
+    "3": {
+      "fvu": 0.001472771670062878,
+      "log10_fvu": -2.8318645784242604,
+      "r2": 0.9985272283299371
+    },
+    "4": {
+      "fvu": 0.0016692541554463869,
+      "log10_fvu": -2.777477533959126,
+      "r2": 0.9983307458445536
+    },
+    "6": {
+      "fvu": 0.002977254214919345,
+      "log10_fvu": -2.526184081233998,
+      "r2": 0.9970227457850807
+    },
+    "8": {
+      "fvu": 0.0039285557681806305,
+      "log10_fvu": -2.4057670774074142,
+      "r2": 0.9960714442318194
+    }
+  },
+  "checkpoints": [
+    {
+      "op": 0,
+      "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3/seed1/op0/ep40.pt",
+      "sha256": "879444ef5ab0d7ac59ca8de99316120251e9b3d82d450c3719404cc5c6e026ce"
+    },
+    {
+      "op": 1,
+      "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3/seed1/op1/ep40.pt",
+      "sha256": "bf27cc3c77f96f4c300814bd23d7f557d69221c35b1037ebf587c8d3eae4e7c8"
+    },
+    {
+      "op": 2,
+      "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3/seed1/op2/ep40.pt",
+      "sha256": "9ba48aecf68f154165c0e0ae2299c36b4cd90d4cd745b694a6e2d24903b8aeb3"
+    },
+    {
+      "op": 3,
+      "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3/seed1/op3/ep40.pt",
+      "sha256": "2722744b466d1ae52a08c119b0975ffa96612a69b83923ce73bcd60fd769ffc0"
+    },
+    {
+      "op": 4,
+      "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3/seed1/op4/ep40.pt",
+      "sha256": "e5dd0bf0a76e26f6b7e5d5485846989bd15069390627c2e1852c2b9083ed0cbc"
+    },
+    {
+      "op": 5,
+      "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3/seed1/op5/ep40.pt",
+      "sha256": "da2bca35887ad844c8ca1dd28e1b35ec1b985dc528d823940394ce6c4b4aac65"
+    }
+  ],
+  "crosscheck_a1_specialist_chain_abs_diff": {
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "6": 0.0,
+    "8": 0.0
+  },
+  "device": "mps",
+  "experiment_id": "bhna_v1_a3_late_op",
+  "git_sha": "e79e4ea",
+  "mask_sha256": "b9e3c31350d9f67313a3e30b3f0482da6ed1b3354cc832c3d91949bad722a85f",
+  "old_mean_log10_fvu": -4.31941818431464,
+  "parent": {
+    "checkpoint": "phase1_general_seed1.pt",
+    "sha256": "d8996db9d02eb97071141f3e519c95e9207c8a21c579732d77348ed6d1998356"
+  },
+  "seed": 1,
+  "train": {
+    "selected_epoch": 40,
+    "source": "E2 selected specialists (six per-op checkpoints, sha256 verified)",
+    "trainable_units": "160:400 (six private slices of 40 units)",
+    "updates": 56400
+  }
+}

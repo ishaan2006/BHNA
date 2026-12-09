@@ -1,0 +1,17 @@
+8f32f44843d4efb9695fbde0abfc57ce4916e3bf
+## master
+?? campaign/
+Apple M4
+10
+17179869184
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   460Gi   397Gi    21Gi    95%    3.8M  221M    2%   /System/Volumes/Data
+3.12.16 (main, Nov 11 2026, 00:09:12) [Clang 23.1.3 ] 2.15.0 True /Users/ishaandixit/interesting_project/bhna/bhna/__init__.py
+{'scipy': False, 'sklearn': False, 'matplotlib': False, 'pandas': False}
+6206d81dc96bb83d5734490686f75f702b57154d8000dca4e7fc4d304c271d06  configs/bhna_v1.yaml
+c6565ad8e4982f80536bf83375dbdd9fd67e89dfb887d2b2ebd8799af839efad  checkpoints/phase1_general_seed0.pt
+d8996db9d02eb97071141f3e519c95e9207c8a21c579732d77348ed6d1998356  checkpoints/phase1_general_seed1.pt
+0c9b7c9a2ec1f2478968a584dd0ba6a1ace5efb60a64cb310a52f132339da190  checkpoints/phase1_general_seed2.pt
+5b1f6fee8e88d274aad717ca1c7dadf5df2564db993ab76ef2a622c5e03a76ef  checkpoints/phase1_general_seed3.pt
+ca7e14e25f900287eb194a4baa0dde7970b7afdd13994edcafe35bb81f160d18  checkpoints/phase1_general_seed4.pt
+4f867b8ed1cdb32c70b227053282f7985ae0a6c39698a7902a206f472f8cd685  results/phase1_general_summary.json

@@ -1,0 +1,71 @@
+{
+  "arm": "moe_ft",
+  "backend": {
+    "checkpoint_sha256": "1422a82f8e8b62dc4925cfa4cdb022e154f9d43dd8529a18ae2a3e4f655cd519",
+    "epoch": 40,
+    "mask_sha256": "22bca55ca45693530be2eefb38bfd811f24d3abdf05e92c5969ea449cf4e8a60",
+    "parent_checkpoint": "phase1_general_seed9.pt",
+    "parent_checkpoint_sha256": "f89e97c71ea97c5c45d7a494b2caba37ccf2ec1b830d8ef9836f52ba21856063"
+  },
+  "backend_lr": 0.001,
+  "backend_trainable_coordinates": 62082,
+  "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a9_finetune/seed9/moe_ft.pt",
+  "checkpoint_sha256": "e89b29c80edd5224b0f431e758c47d3bbe4f85da7e402182df7c83b84b7a4463",
+  "depths": {
+    "2": {
+      "fvu": 0.002259484957955471,
+      "log10_fvu": -2.645990545547066,
+      "r2": 0.9977405150420445
+    },
+    "3": {
+      "fvu": 0.004270048153480643,
+      "log10_fvu": -2.3695672273934747,
+      "r2": 0.9957299518465194
+    },
+    "4": {
+      "fvu": 0.005136139891090741,
+      "log10_fvu": -2.2893631560643195,
+      "r2": 0.9948638601089093
+    },
+    "6": {
+      "fvu": 0.009180336221077168,
+      "log10_fvu": -2.0371414128854046,
+      "r2": 0.9908196637789228
+    },
+    "8": {
+      "fvu": 0.013331168999489384,
+      "log10_fvu": -1.8751317659824296,
+      "r2": 0.9866688310005106
+    }
+  },
+  "device": "mps",
+  "epochs": 10,
+  "experiment_id": "bhna_v1_a9_incontext_finetune",
+  "final_train_loss": 0.0011683800001248093,
+  "finetune": true,
+  "k": 4,
+  "n_eval": 4000,
+  "n_train": 60000,
+  "op_accuracy": {
+    "0": 1.0,
+    "1": 0.9980000257492065,
+    "2": 0.9980000257492065,
+    "3": 0.9994999766349792,
+    "4": 0.9965000152587891,
+    "5": 0.9890000224113464
+  },
+  "op_accuracy_mean": 0.996833344300588,
+  "per_op_r2": {
+    "0": 0.9997158424090482,
+    "1": 0.9996339291620895,
+    "2": 0.9996208423370916,
+    "3": 0.9995806659163003,
+    "4": 0.99659157924083,
+    "5": 0.9954983182789289
+  },
+  "seed": 9,
+  "slope": 0.12142477989270241,
+  "tiny": false,
+  "updates": 14070,
+  "wall_time_s": 64.84249408400501
+}

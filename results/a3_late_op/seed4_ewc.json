@@ -1,0 +1,98 @@
+{
+  "amendment": "A3",
+  "arm": "ewc",
+  "arm_index": 4,
+  "atomic": {
+    "0": 0.9648133071603817,
+    "1": 0.9614194477788985,
+    "2": 0.9805514780575928,
+    "3": 0.9809446586272943,
+    "4": 0.9374697885558824,
+    "5": 0.9994140214047779
+  },
+  "chains": {
+    "2": {
+      "fvu": 0.06073673424503889,
+      "log10_fvu": -1.2165485633806852,
+      "r2": 0.9392632657549611
+    },
+    "3": {
+      "fvu": 0.10284518030913825,
+      "log10_fvu": -0.9878160560761269,
+      "r2": 0.8971548196908617
+    },
+    "4": {
+      "fvu": 0.1589501611767674,
+      "log10_fvu": -0.7987390273708176,
+      "r2": 0.8410498388232326
+    },
+    "6": {
+      "fvu": 0.2737524411370711,
+      "log10_fvu": -0.56264199939335,
+      "r2": 0.7262475588629289
+    },
+    "8": {
+      "fvu": 0.45144532682171834,
+      "log10_fvu": -0.3453948382571765,
+      "r2": 0.5485546731782817
+    }
+  },
+  "checkpoints": [
+    {
+      "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a3_late_op/seed4/ewc.pt",
+      "sha256": "e9bf2ccf509f83bb34e046e2565f2f70fd4df7c3302437e5146256fed62fbe57"
+    }
+  ],
+  "device": "mps",
+  "experiment_id": "bhna_v1_a3_late_op",
+  "git_sha": "e79e4ea",
+  "mask_sha256": "cc7062ff174d1fbfe5450143690856f7216f1c020728cdc7541d20a3c61cc722",
+  "old_mean_log10_fvu": -1.5004519757198203,
+  "parent": {
+    "checkpoint": "phase1_general_seed4.pt",
+    "sha256": "ca7e14e25f900287eb194a4baa0dde7970b7afdd13994edcafe35bb81f160d18"
+  },
+  "seed": 4,
+  "train": {
+    "active_end": 400,
+    "final_train_loss": 0.00046065013429665187,
+    "gated": false,
+    "lambda": {
+      "rule": "best mean validation atomic R^2 over six ops; ties go to the smaller lambda",
+      "selected": 1000.0,
+      "sweep": {
+        "10": {
+          "final_train_loss": 0.00031450809434086007,
+          "updates": 9400,
+          "val_mean_r2": 0.9260540502594914
+        },
+        "100": {
+          "final_train_loss": 0.0003350787569441773,
+          "updates": 9400,
+          "val_mean_r2": 0.9544598354696371
+        },
+        "1000": {
+          "final_train_loss": 0.00046065013429665187,
+          "updates": 9400,
+          "val_mean_r2": 0.9711210705663529
+        },
+        "10000": {
+          "final_train_loss": 0.0006881021797914612,
+          "updates": 9400,
+          "val_mean_r2": 0.9605487145719662
+        }
+      },
+      "sweep_updates_total": 37600
+    },
+    "rows": {
+      "op5_rows": 60000,
+      "replay_rows": 0
+    },
+    "shuffle_offset": 87400,
+    "trainable": [
+      160,
+      400
+    ],
+    "updates": 9400
+  }
+}

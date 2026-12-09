@@ -1,0 +1,69 @@
+{
+  "amendment": "A3",
+  "arm": "dense_joint",
+  "arm_index": null,
+  "atomic": {
+    "0": 0.9997701054665832,
+    "1": 0.9998877143921969,
+    "2": 0.9998858519158356,
+    "3": 0.9999148701187777,
+    "4": 0.999478670474113,
+    "5": 0.9988246054639143
+  },
+  "chains": {
+    "2": {
+      "fvu": 0.0008203518498712814,
+      "log10_fvu": -3.08599983824624,
+      "r2": 0.9991796481501287
+    },
+    "3": {
+      "fvu": 0.0010204549469704505,
+      "log10_fvu": -2.9912061646020462,
+      "r2": 0.9989795450530295
+    },
+    "4": {
+      "fvu": 0.001938571641391662,
+      "log10_fvu": -2.712518144676809,
+      "r2": 0.9980614283586083
+    },
+    "6": {
+      "fvu": 0.002792800429833542,
+      "log10_fvu": -2.5539600973525998,
+      "r2": 0.9972071995701665
+    },
+    "8": {
+      "fvu": 0.0033649605349984624,
+      "log10_fvu": -2.4730200249118925,
+      "r2": 0.9966350394650015
+    }
+  },
+  "checkpoints": [
+    {
+      "path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a2_dense/seed2/ep40.pt",
+      "sha256": "23a034c2c938947e2392630d31fde94a73591f0e217ec37bc6f7c42af3633633"
+    }
+  ],
+  "crosscheck_a2_chain_abs_diff": {
+    "2": 0.0,
+    "3": 0.0,
+    "4": 0.0,
+    "6": 0.0,
+    "8": 0.0
+  },
+  "device": "mps",
+  "experiment_id": "bhna_v1_a3_late_op",
+  "git_sha": "e79e4ea",
+  "mask_sha256": "c2b2e1db67c383275a7931087c2dda5446a376f7e2767f012df24d157900ea79",
+  "old_mean_log10_fvu": -3.7766968569852715,
+  "parent": {
+    "checkpoint": "phase1_general_seed2.pt",
+    "sha256": "0c9b7c9a2ec1f2478968a584dd0ba6a1ace5efb60a64cb310a52f132339da190"
+  },
+  "seed": 2,
+  "train": {
+    "selected_epoch": 40,
+    "source": "A2 selected dense checkpoint (sha256 verified)",
+    "trainable_units": "160:400",
+    "updates": 56280
+  }
+}

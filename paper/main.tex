@@ -1,0 +1,102 @@
+\documentclass{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{longtable,graphicx,amsmath,amssymb,hyperref}
+\title{Difficulty-Aware Specialists Compose More Accurately Than\\Capacity-Matched Dense and Learned-Routing Models:\\A Preregistered Study on Synthetic Operator Chains}
+\author{}
+\date{}
+\begin{document}\maketitle
+
+\begin{abstract}
+We study whether separating a small residual network into operation-specific specialists improves compositional generalization over long chains of atomic transformations in $\mathbb{R}^4$. All analyses follow a preregistration with seven dated amendments (A1--A7), each recorded before the data it governs. Three findings temper the original hypothesis. First, a general model applied as successive atomic steps already reaches $R^2 \approx 0.995$ on held-out operation pairs, so held-out pair accuracy is not a meaningful bar for composition. Second, the initial specialist gain over that chained baseline ($-0.73$ $\log_{10}$ unexplained variance) is fully explained by added trained capacity: a dense model training the same 240 units matches or beats equal-width specialists. Third, in a late-operation setting, specialists avoid forgetting but are equivalent to 5\% replay at depth~2, and a gated dense model beats them. A diagnostic then showed the remaining deficit comes from the two hardest operations. With capacity allocated by difficulty (20 units for each of four easy operations, 80 for each of two hard ones; 240 total), specialists beat the capacity-matched dense model ($-0.108$ at depth~2, $-0.173$ at depth~8; 90\% CIs exclude zero), survive a tuning-matched dense control, and beat a learned-routing mixture of experts by $\approx 0.47$ ($\approx 3\times$ less error), while activating 132--192 instead of 400 units per input. A confirmatory replication on five fresh seeds with nothing re-tuned reproduced all four primary verdicts. Finally, with the operation label removed and only four demonstrations of each operation given, an identical learned front end identified the operation reliably only when feeding specialists (10/10 seeds, against 7/10 for dense and 6/10 for MoE). Specialists then beat dense by $0.80$ and MoE by $1.02$ $\log_{10}$ at depth~2 with frozen back ends. With back ends fine-tuned jointly they still beat dense by $0.16$ and MoE by $0.43$, close to the label-given advantage. When a genuinely new operation (L2 normalization, never seen by the parent) is added from its own data only, a new specialist leaves every old operation bit-identical. It ties 5\% replay on short mixed chains and beats it at depth~8 ($-0.25$), and it is equivalent to a gated dense model. Finally, a fixed validation-only rule that chooses each operation's width from a grid reproduced the advantage over dense ($-0.139$ at depth~2, $-0.208$ at depth~8) without any hand-chosen widths.
+\end{abstract}
+
+\section{Setup}
+\paragraph{Task.} Six atomic operations on $x \in \mathbb{R}^4$ (rotate, scale, shear, translate, project, reflect) are parameterized by $p \in \mathbb{R}^4$. Inputs are encoded as a 26-dimensional vector $[x, \mathrm{onehot}(op_1), p_1, \mathrm{onehot}(op_2), p_2]$. A composition $A$ then $B$ is evaluated without teacher forcing. Chains of depth $d \in \{3,4,6,8\}$ use uniformly sampled operation sequences without immediate repeats; depth~2 uses the 24 held-out ordered pairs. All evaluation sets use dedicated generator seeds and are never used for training, selection or calibration.
+
+\paragraph{Substrate and parent.} A two-layer pre-norm residual FFN with a 512-unit masked substrate, $d_{\text{model}}=64$, a linear stem and readout. A Phase~1 parent trains the 160 general units on atomic and offset-1 pair data (five seeds; atomic $R^2 = 0.998$, held-out pair $R^2 = 0.575$ when both operations are given in one input). The stem, norms, readout and general units are then frozen bitwise in every later arm. These are checked after the first optimizer step and at every checkpoint.
+
+\paragraph{Arms.} \emph{Specialists} train a private slice of units for one operation, active together with that operation's extracted general units (E1 activation masks), and chain by feeding each prediction to the next operation's specialist. \emph{Dense} trains the same 240 units (160:400) jointly on all six operations with every unit active. \emph{Gated dense} adds units that are active only for a new operation. \emph{MoE} uses the six 40-unit slices as experts with a learned linear router (Switch-style top-1 or top-2 with load balancing). \emph{Fusion} learns a softmax mixture over frozen specialists. All trainable arms share data streams, optimizer (AdamW, lr $3\times10^{-3}$, no weight decay), cosine schedule, batch 256, 40 epochs and epoch selection on validation only.
+
+\paragraph{Metric and decision rule.} Chain accuracy is $\log_{10}$ of the fraction of variance unexplained, $\log_{10}(1-R^2)$. For each contrast, per-seed differences are paired across seeds. A contrast is \emph{better} if the mean difference is at most $-0.1$ (about 21\% less unexplained variance) with one-sided paired $t$ $p<0.05$. It is \emph{equivalent} if the 90\% paired $t$ interval lies within $\pm 0.1$, and \emph{inconclusive} otherwise.
+
+\section{Results}
+Table~\ref{tab:verdicts} lists every preregistered verdict. Table~\ref{tab:chain} gives chain accuracy for all arms, and Figure~\ref{fig:depth} shows it against depth.
+
+\begin{center}\refstepcounter{table}\label{tab:verdicts}\textbf{Table~\thetable:} Preregistered verdicts (A1--A7).\end{center}
+\input{generated/findings_verdicts.tex}
+
+\subsection{Chaining makes held-out pairs easy (A1)}
+The parent scores $R^2=0.574$ on held-out pairs when both operations are encoded in one input, but $0.995$ when applied as two atomic steps. Equal-width specialists chained the same way reach $0.999$ ($-0.73$ $\log_{10}$ FVU, consistent at every depth). The original held-out ceiling therefore says nothing about compositional structure. Amendment A1 replaced it with chain-based endpoints and a chained-parent comparator.
+
+\subsection{Capacity explains the first specialist gain (A2)}
+A dense model training the same 240 units on the union of the specialists' data, with an equal number of updates, beats the equal-width specialists at depth~2 (specialist $-$ dense $= +0.144$, 90\% CI $[0.071, 0.217]$). Depth~8 is inconclusive ($+0.051$). Modularity per se did not explain the A1 gain.
+
+\subsection{Late operation addition (A3)}
+When operation~5 arrives after operations 0--4 and old data is unavailable, naive fine-tuning, new-units-only training and EWC all forget heavily. Their old-operation $\log_{10}$ FVU is $-1.3$ to $-1.6$, against $-4.07$ before. Specialists lose nothing by construction. Against 5\% replay they are equivalent at depth~2 ($-0.008$) and marginally better at depth~8 ($-0.104$, $p=0.033$). A gated dense model, whose new units are active only for the new operation, beats the specialists on chains. Protection from forgetting comes from routing, not from separate modules (Table~\ref{tab:lateop}).
+
+\subsection{Diagnosis: the hard operations (exploratory)}
+Chain states do not drift out of distribution (median state norm $\approx 1.7$ at every step), and specialists extrapolate to wider inputs better than dense. Per operation, specialists are far more accurate on operations 0--3 but worse on project and reflect (operations 4 and 5), which dominate chain error. In a seed-0 pilot, widening the hard specialists from 40 to 80 units reduced their validation error by 0.34--0.44 $\log_{10}$, while narrowing the easy ones to 20 units cost little. This analysis was not preregistered. It motivated A4 and is disclosed there.
+
+\subsection{Difficulty-aware widths (A4, A5)}
+With widths 20/20/20/20/80/80 (240 units total, all else as E2), specialists beat dense at both preregistered depths: $-0.108$ $[-0.173, -0.043]$, $p=0.012$ at depth~2, and $-0.173$ $[-0.249, -0.096]$, $p=0.004$ at depth~8. The advantage grows with depth. A5 gave dense the analogous tuning step, up-weighting operations 4--5 in its loss by the same 4:1 ratio. That model was worse on validation in every seed, so the verdicts were unchanged.
+
+\subsection{Learned routing (A6)}
+A mixture of experts built in the same substrate, with the same experts, initialization and budget, routes poorly even though the operation one-hot is in its input. Its top-1 routing purity is 0.55 (0.32 for top-2). Specialists beat it by $-0.474$ $[-0.532, -0.415]$ at depth~2 and $-0.466$ at depth~8. Even equal-width specialists beat it by $\approx 0.23$. A learned fusion over frozen specialists recovers the equal-width specialists exactly, but not the width-allocated ones.
+
+\begin{table}[t]\caption{Chain $\log_{10}$ FVU by arm and depth (seeds 0--4).}\label{tab:chain}
+{\setlength{\tabcolsep}{3pt}\renewcommand{\small}{\scriptsize}\input{generated/findings_chain.tex}}\end{table}
+
+\begin{figure}[t]\centering
+\IfFileExists{generated/findings_depth.pdf}{\includegraphics[width=0.75\linewidth]{generated/findings_depth.pdf}}{}
+\caption{Mean chain $\log_{10}$ FVU against depth (seeds 0--4, $\pm$ sample SD). Lower is better.}\label{fig:depth}
+\end{figure}
+
+\subsection{Confirmatory replication on fresh seeds (A7)}
+The full pipeline was rerun on seeds 5--9, which had never been trained or inspected, with no re-tuning: Phase~1 parent, E1 masks, specialists, dense and MoE. All four primary verdicts were \emph{specialists better}. Against dense the differences were $-0.120$ $[-0.171, -0.069]$ at depth~2 and $-0.168$ $[-0.222, -0.114]$ at depth~8. Against MoE top-1 they were $-0.458$ and $-0.512$ (Table~\ref{tab:rep}).
+
+\begin{table}[t]\caption{Confirmatory replication on fresh seeds 5--9 (A7) and pooled estimates.}\label{tab:rep}
+\input{generated/findings_replication.tex}\end{table}
+
+\subsection{Inferring the operation from demonstrations (A8)}
+In this task $(x, p)$ are drawn identically for every operation, so the operation cannot be inferred from the query alone. A8 removes the op label and supplies four demonstrations $(x_i, p_i, y_i)$ of the same operation per step. A DeepSets front end with identical architecture, initialization and training recipe in every arm maps the demonstrations to a soft operation code $q$, learned from the task loss only. Back ends are the already-selected checkpoints, frozen: specialists mix their outputs by $q$, while dense and MoE take $q$ in place of the op one-hot. Over seeds 0--9 all four primary verdicts were \emph{specialists better}: $-0.800$ $[-1.229, -0.370]$ and $-0.743$ against dense, and $-1.021$ $[-1.437, -0.604]$ and $-0.929$ against MoE, at depths 2 and 8. Much of the gap comes from optimization. Behind specialists the front end reached $\geq 99.8\%$ op accuracy on every seed, but behind dense and MoE it merged two operations (accuracy $5/6$) on 3 and 4 of 10 seeds. Excluding every seed with such a collapse (exploratory), specialists still lead by $\approx 0.4$--$0.5$. Removing the label cost specialists $0.29$/$0.39$ and the other back ends $0.8$--$1.0$ (Table~\ref{tab:ic}).
+
+\subsection{Jointly fine-tuned back ends (A9)}
+Because the A8 back ends were frozen and trained on exact op codes, dense and MoE received an unfamiliar soft input. A9 repeats A8 but fine-tunes each back end's trainable units jointly with the front end (back-end learning rate $10^{-3}$), keeping everything else frozen bitwise. Fine-tuning improved dense by $0.61$ and MoE by $0.56$ at depth~2, and did not help specialists ($+0.03$). All four primary verdicts remained \emph{specialists better}. Against dense the differences were $-0.161$ $[-0.192, -0.131]$ at depth~2 and $-0.124$ $[-0.187, -0.061]$ at depth~8. Against MoE they were $-0.434$ and $-0.361$. Op-inference collapses fell to 1/10 seeds for dense and 3/10 for MoE (0/10 for specialists). Most of A8's larger gap therefore came from frozen back ends. The remaining advantage is about the size of the label-given advantage over dense (A4, A7).
+
+\begin{table}[t]\caption{In-context operation inference, seeds 0--9: frozen back ends (A8, \texttt{*\_ic}) and jointly fine-tuned back ends (A9, \texttt{*\_ft}).}\label{tab:ic}
+\IfFileExists{generated/findings_incontext.tex}{\input{generated/findings_incontext.tex}}{}\end{table}
+\begin{table}[t]\caption{Late operation addition (A3): old-operation accuracy and chain accuracy.}\label{tab:lateop}
+{\setlength{\tabcolsep}{4pt}\renewcommand{\small}{\footnotesize}\input{generated/findings_late_op.tex}}\end{table}
+
+\subsection{Plugging in a new operation (A10)}
+A10 adds an operation the parent never saw, L2 normalization $y = x/\lVert x\rVert$ (op~7), using only that operation's training data, with the op label given. The four arms are:
+\begin{itemize}
+\item a new 40-unit specialist, with all old specialists untouched;
+\item a dense model fine-tuned naively;
+\item the same with a 5\% replay buffer of old data;
+\item a gated dense model whose new units fire only for op~7.
+\end{itemize}
+All arms learn the new operation ($R^2 \approx 0.999$). Naive fine-tuning destroys the old operations: their mean atomic $\log_{10}$ FVU rises by 3.3. Replay limits the damage to $+0.55$. The specialist and gated arms leave every old-operation output bit-identical in every seed. On chains mixing the new operation with the old six, specialists and replay are equivalent at depth~2 ($-0.021$), and specialists are better at depth~8 ($-0.254$ $[-0.275, -0.233]$), where replay's degraded old operations compound. Against the gated dense model both depths are \emph{equivalent} ($+0.069$, $-0.022$). As in A3, protection comes from routing new capacity away from old operations, which modular specialists and gated dense units both do. Mixed chains contain op~7 at least once, so op~7 is over-represented in early positions; all arms share identical chain sets (Table~\ref{tab:plugin}).
+
+\begin{table}[t]\caption{Plug-in of a new operation (A10, seeds 0--9).}\label{tab:plugin}
+\IfFileExists{generated/findings_plugin.tex}{\input{generated/findings_plugin.tex}}{}\end{table}
+
+\subsection{Automatic width allocation (A11)}
+The A4 widths were hand-chosen from a one-seed pilot. A11 replaces the hand choice with a rule fixed in advance. For every seed and operation, a specialist is trained at each width in $\{10, 20, 40, 60, 80\}$ with the A4 recipe ($10 \times 6 \times 5 = 300$ runs). One width per operation is then chosen to minimize the summed validation FVU subject to a 240-unit budget, by exhaustive search; no evaluation data or chains are used. The rule chose 40 units for rotate in every seed, mostly 20 for scale, shear and translate, 60 (8/10 seeds) or 80 for project, and 80 for reflect, always using the full budget. It thus largely rediscovers the hand allocation, apart from rotate. The automatically allocated specialists beat dense by $-0.139$ $[-0.174, -0.105]$ at depth~2 and $-0.208$ $[-0.250, -0.165]$ at depth~8 (both \emph{specialists better}, $p<10^{-4}$). They improve slightly but consistently on the hand allocation ($-0.025$ and $-0.037$, within the equivalence band) and beat MoE top-1 by $\approx 0.5$ (Table~\ref{tab:auto}).
+
+\begin{table}[t]\caption{Automatic width allocation (A11, seeds 0--9): chosen widths and contrasts.}\label{tab:auto}
+\IfFileExists{generated/findings_auto.tex}{\input{generated/findings_auto.tex}}{}\end{table}
+
+\section{Limitations}
+\begin{itemize}
+\item \textbf{Routing and op identity.} A4--A7 give the operation identity; learned routers in the same substrate did not recover it. A8 removes the label but supplies demonstrations, and uses frozen back ends trained on exact one-hot codes. Dense and MoE therefore receive an unfamiliar soft input while specialists mix outputs. A9 fine-tunes the back ends jointly and shows this explains most, but not all, of the A8 gap.
+\item \textbf{Synthetic, small scale.} Six linear-algebraic operations in $\mathbb{R}^4$, a 64-wide two-layer network and a single device type (Apple MPS). Generality to larger models or natural tasks is untested.
+\item \textbf{Researcher degrees of freedom.} The A4 allocation came from a one-seed pilot. The fresh-seed replication (A7) and the validation-only allocation rule (A11) address this, but the width grid and budget are fixed design choices, and the dense model received a single analogous tuning step.
+\item \textbf{Modest absolute margin.} Against dense the depth-2 effect ($\approx -0.11$ to $-0.12$) only just exceeds the preregistered $-0.1$ threshold. The effect is clearer at depth~8.
+\item \textbf{Original design not run.} The hierarchical parent (E3), the reserve stages (E4--E6) and the interchange-intervention gate (E9) were closed before implementation (DECISIONS~10). Chaining already composes well (A1), and intervention accuracy at the chained interface is trivially $\approx 1$ for any chained model.
+\end{itemize}
+
+\section{Reproducibility}
+Every number above comes from committed JSON under \texttt{results/}: \texttt{a1\_chain}, \texttt{a2\_dense}, \texttt{a3\_late\_op}, \texttt{a4\_eval}, \texttt{a5\_eval}, \texttt{a6\_routing} and \texttt{rep}. Tables are generated by \texttt{paper/generate\_findings.py}. The preregistration and amendments are in \texttt{campaign/PREREG.md}, and the decision log and run history are in \texttt{campaign/DECISIONS.md} and \texttt{campaign/MANIFEST.md}. Exploratory pilots are under \texttt{scripts/pilots/} and \texttt{results/pilot\_*}.
+
+\end{document}

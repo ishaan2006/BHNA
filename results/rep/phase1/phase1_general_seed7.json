@@ -1,0 +1,19 @@
+{
+  "experiment_id": "bhna_v1_phase1_general",
+  "seed": 7,
+  "active_params": 43524,
+  "total_params": 151110,
+  "active_flops": 85760,
+  "atomic_r2": 0.9976823392816517,
+  "familiar_r2": 0.9786715549532562,
+  "heldout_r2": 0.6197582086394644,
+  "depth3_r2": 0.6794300688892434,
+  "mean_iia": null,
+  "checkpoint_path": "checkpoints/rep_phase1/phase1_general_seed7.pt",
+  "atomic_mse": 0.002250369405373931,
+  "familiar_mse": 0.021107029169797897,
+  "heldout_mse": 0.3788745701313019,
+  "depth3_mse": 0.3116303086280823,
+  "calibration_round": 0,
+  "gate_passed": true
+}

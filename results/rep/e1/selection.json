@@ -1,0 +1,30 @@
+{
+  "selected_arm": "activation",
+  "selected_masks_by_seed": [
+    {
+      "seed": 5,
+      "mask_path": "/Users/ishaandixit/interesting_project/bhna/results/rep/e1/mask_seed5_activation.pt",
+      "mask_sha256": "70af40b5e0209a0d04b42b0a8d4422b93d72276d3810a1fb7ab57a22fecb2092"
+    },
+    {
+      "seed": 6,
+      "mask_path": "/Users/ishaandixit/interesting_project/bhna/results/rep/e1/mask_seed6_activation.pt",
+      "mask_sha256": "08ceb16a2265791629275c09805ecacc89d71cfa9e90700e731b42bf28f1e64e"
+    },
+    {
+      "seed": 7,
+      "mask_path": "/Users/ishaandixit/interesting_project/bhna/results/rep/e1/mask_seed7_activation.pt",
+      "mask_sha256": "839d2f5966a57f78b8e44646b73272865134384b3a49e516759a386a4a605756"
+    },
+    {
+      "seed": 8,
+      "mask_path": "/Users/ishaandixit/interesting_project/bhna/results/rep/e1/mask_seed8_activation.pt",
+      "mask_sha256": "d802fd3364d5af748f482089ecc3d0a07011396be99923bd3b2ac0da9c4e76ec"
+    },
+    {
+      "seed": 9,
+      "mask_path": "/Users/ishaandixit/interesting_project/bhna/results/rep/e1/mask_seed9_activation.pt",
+      "mask_sha256": "22bca55ca45693530be2eefb38bfd811f24d3abdf05e92c5969ea449cf4e8a60"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "active_flops": 208640,
+  "active_params": 105444,
+  "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a2_dense/seed1/ep40.pt",
+  "checkpoint_sha256": "3ae67d7a3043dca18edb68e65427e12015927bba70b02c1722841b4a4a8a89cc",
+  "device": "mps",
+  "epoch": 40,
+  "eval_atomic_r2": [
+    0.999803928519047,
+    0.9999090924975483,
+    0.9999108325607553,
+    0.9999309712802259,
+    0.9995199226675802,
+    0.9991076941460323
+  ],
+  "experiment_id": "bhna_v1_a2_dense",
+  "freeze_check": {
+    "checkpoint": true,
+    "first_update": true
+  },
+  "git_sha": "22fd49d",
+  "lr": 4.623999400308056e-06,
+  "mask_sha256": "b9e3c31350d9f67313a3e30b3f0482da6ed1b3354cc832c3d91949bad722a85f",
+  "mean_val_atomic_r2": 0.9997069186248609,
+  "parent_checkpoint_sha256": "d8996db9d02eb97071141f3e519c95e9207c8a21c579732d77348ed6d1998356",
+  "seed": 1,
+  "total_params": 151110,
+  "train_loss": 0.00023583189290215135,
+  "updates": 56280,
+  "val_atomic_r2": [
+    0.9998038552528455,
+    0.9999051923245357,
+    0.9999095016561641,
+    0.9999329361384083,
+    0.9995502020571048,
+    0.9991398243201076
+  ],
+  "wall_time_s": 96.9536813329978
+}

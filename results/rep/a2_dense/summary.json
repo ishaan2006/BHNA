@@ -1,0 +1,150 @@
+{
+  "amendment": "A2",
+  "descriptive": {
+    "dense_chain": {
+      "2": {
+        "mean": -3.1717233338282975,
+        "n": 5,
+        "per_seed": [
+          -3.215714231852458,
+          -3.117166548174838,
+          -3.2621438960618563,
+          -2.9857754111370385,
+          -3.2778165819152965
+        ],
+        "sd": 0.12136713649840143
+      },
+      "3": {
+        "mean": -3.0253713057394167,
+        "n": 5,
+        "per_seed": [
+          -3.0577170337433976,
+          -2.949514382001889,
+          -3.016134459585437,
+          -3.0273684829836083,
+          -3.0761221703827517
+        ],
+        "sd": 0.04864534228703642
+      },
+      "4": {
+        "mean": -2.8932464137840066,
+        "n": 5,
+        "per_seed": [
+          -2.917494960896729,
+          -2.8077502136041343,
+          -2.9534704648095866,
+          -2.7998851286535835,
+          -2.987631300955999
+        ],
+        "sd": 0.08536592571377688
+      },
+      "6": {
+        "mean": -2.6164048736516112,
+        "n": 5,
+        "per_seed": [
+          -2.589555553758139,
+          -2.5196807640134216,
+          -2.6533131903290577,
+          -2.589823721613466,
+          -2.729651138543972
+        ],
+        "sd": 0.07900939399804134
+      },
+      "8": {
+        "mean": -2.551463083964795,
+        "n": 5,
+        "per_seed": [
+          -2.5995573118967394,
+          -2.4543038165689546,
+          -2.600021565298933,
+          -2.537404594119623,
+          -2.5660281319397247
+        ],
+        "sd": 0.06025090428778409
+      },
+      "slope": {
+        "mean": 0.10711557313855542,
+        "n": 5,
+        "per_seed": [
+          0.10947537058765323,
+          0.11363448787357096,
+          0.10882585153044072,
+          0.08766413313175231,
+          0.11597802256935984
+        ],
+        "sd": 0.011268223836886929
+      }
+    }
+  },
+  "experiment_id": "bhna_v1_a2_dense",
+  "flags": {
+    "5": null,
+    "6": null,
+    "7": null,
+    "8": null,
+    "9": null
+  },
+  "generator": {
+    "amendment": "A1",
+    "depth2": {
+      "generator_seed": "seed*1_000_003+90_100",
+      "pairs": "get_cyclic_splits((1,))[1] (24 held-out ordered pairs, pair-major)",
+      "rows_per_pair": 250
+    },
+    "depth_gt2": {
+      "chains_per_depth": 2000,
+      "draw_order": [
+        "ops",
+        "x",
+        "params_per_step_in_step_order"
+      ],
+      "generator_seed": "seed*1_000_003+90_000+d",
+      "ops": "uniform over 0..5, no two consecutive equal; first op uniform, then op_k = (op_{k-1} + u_k) mod 6 with u_k uniform on 1..5"
+    },
+    "depths": [
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "metric": "log10 FVU, FVU = max(1 - compute_r2(y, pred), 1e-12)",
+    "params": "_sample_params(n, 4, 0.25, g) per step, in step order",
+    "slope": "OLS slope of log10 FVU on depth over DEPTHS",
+    "teacher_forcing": false,
+    "x": "randn(n, 4) ~ N(0, I_4)"
+  },
+  "git_sha": "4bc4457",
+  "paired": {},
+  "seeds": [
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "selected_epochs": {
+    "5": 40,
+    "6": 40,
+    "7": 40,
+    "8": 40,
+    "9": 40
+  },
+  "updates": {
+    "dense_expected_total": 56280,
+    "dense_total_per_seed": {
+      "5": 56280,
+      "6": 56280,
+      "7": 56280,
+      "8": 56280,
+      "9": 56280
+    },
+    "specialists_expected_total_6x": 56400
+  },
+  "verdict": {},
+  "verdict_depths": [
+    2,
+    8
+  ],
+  "verdict_rule": "PREREG A2: 'Specialization beyond capacity' if mean <= -0.1 and one-sided p < 0.05; 'Capacity explains the A1 gain' if 90% paired t-interval within +-0.1; 'Dense better' if mean >= +0.1 and one-sided p < 0.05 in that direction; otherwise 'Inconclusive'."
+}

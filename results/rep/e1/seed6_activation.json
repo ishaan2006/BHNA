@@ -1,0 +1,35 @@
+{
+  "seed": 6,
+  "method": "activation",
+  "checkpoint": "checkpoints/rep_phase1/phase1_general_seed6.pt",
+  "checkpoint_sha256": "ffe9cad75fd9dd8772f189af357ffbdb9e2a7d35b3a9b667edcbc3cef8b490d9",
+  "mask_path": "results/rep/e1/mask_seed6_activation.pt",
+  "mask_sha256": "08ceb16a2265791629275c09805ecacc89d71cfa9e90700e731b42bf28f1e64e",
+  "op_scores": {
+    "0": {
+      "r2": 0.941785781456209,
+      "full_general_r2": 0.9988377955688295
+    },
+    "1": {
+      "r2": 0.9690098417273264,
+      "full_general_r2": 0.9995432715967287
+    },
+    "2": {
+      "r2": 0.9781909999910056,
+      "full_general_r2": 0.9993445055371635
+    },
+    "3": {
+      "r2": 0.963966712698471,
+      "full_general_r2": 0.9995588650258415
+    },
+    "4": {
+      "r2": 0.8796412556534462,
+      "full_general_r2": 0.9956723909606192
+    },
+    "5": {
+      "r2": 0.7180467689676371,
+      "full_general_r2": 0.9950295561023631
+    }
+  },
+  "retention": 0.9084402267490158
+}

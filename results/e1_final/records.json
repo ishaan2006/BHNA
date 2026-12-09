@@ -1,0 +1,527 @@
+[
+  {
+    "seed": 0,
+    "method": "activation",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed0.pt",
+    "checkpoint_sha256": "c6565ad8e4982f80536bf83375dbdd9fd67e89dfb887d2b2ebd8799af839efad",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed0_activation.pt",
+    "mask_sha256": "de48b6a3e3c1556f103529829c1cc40a8ef25552e0a62425cb448b669aa82b04",
+    "op_scores": {
+      "0": {
+        "r2": 0.9288112436235002,
+        "full_general_r2": 0.9987946484423178
+      },
+      "1": {
+        "r2": 0.9803634455705305,
+        "full_general_r2": 0.9994730470122359
+      },
+      "2": {
+        "r2": 0.9710457918989898,
+        "full_general_r2": 0.9994575641799062
+      },
+      "3": {
+        "r2": 0.9592460869184593,
+        "full_general_r2": 0.9996310376962148
+      },
+      "4": {
+        "r2": 0.9027036358524648,
+        "full_general_r2": 0.9970858350212365
+      },
+      "5": {
+        "r2": 0.745239333922345,
+        "full_general_r2": 0.9942698989278577
+      }
+    },
+    "retention": 0.914568256297715
+  },
+  {
+    "seed": 0,
+    "method": "whitened",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed0.pt",
+    "checkpoint_sha256": "c6565ad8e4982f80536bf83375dbdd9fd67e89dfb887d2b2ebd8799af839efad",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed0_whitened.pt",
+    "mask_sha256": "7347d2ffd3e8acf26e91d05bc13e04dad8ea8b8ebb038aee2005c507364e19d8",
+    "op_scores": {
+      "0": {
+        "r2": 0.7102126371144686,
+        "full_general_r2": 0.9987946484423178
+      },
+      "1": {
+        "r2": 0.974061003028858,
+        "full_general_r2": 0.9994730470122359
+      },
+      "2": {
+        "r2": 0.9529927513207879,
+        "full_general_r2": 0.9994575641799062
+      },
+      "3": {
+        "r2": 0.9634899295851712,
+        "full_general_r2": 0.9996310376962148
+      },
+      "4": {
+        "r2": 0.8330208411646303,
+        "full_general_r2": 0.9970858350212365
+      },
+      "5": {
+        "r2": 0.5716544265145107,
+        "full_general_r2": 0.9942698989278577
+      }
+    },
+    "retention": 0.8342385981214044
+  },
+  {
+    "seed": 0,
+    "method": "random",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed0.pt",
+    "checkpoint_sha256": "c6565ad8e4982f80536bf83375dbdd9fd67e89dfb887d2b2ebd8799af839efad",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed0_random.pt",
+    "mask_sha256": "96efcb3ee2e2f15cb905f53e25cfe80ee072e3d263834d1720a315f578da8b07",
+    "op_scores": {
+      "0": {
+        "r2": 0.8365646035407297,
+        "full_general_r2": 0.9987946484423178
+      },
+      "1": {
+        "r2": 0.9310246154075551,
+        "full_general_r2": 0.9994730470122359
+      },
+      "2": {
+        "r2": 0.8220839787712295,
+        "full_general_r2": 0.9994575641799062
+      },
+      "3": {
+        "r2": 0.935306724410123,
+        "full_general_r2": 0.9996310376962148
+      },
+      "4": {
+        "r2": 0.7805574474323813,
+        "full_general_r2": 0.9970858350212365
+      },
+      "5": {
+        "r2": 0.5302499946101784,
+        "full_general_r2": 0.9942698989278577
+      }
+    },
+    "retention": 0.8059645606953662
+  },
+  {
+    "seed": 1,
+    "method": "activation",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed1.pt",
+    "checkpoint_sha256": "d8996db9d02eb97071141f3e519c95e9207c8a21c579732d77348ed6d1998356",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed1_activation.pt",
+    "mask_sha256": "b9e3c31350d9f67313a3e30b3f0482da6ed1b3354cc832c3d91949bad722a85f",
+    "op_scores": {
+      "0": {
+        "r2": 0.8369599792709747,
+        "full_general_r2": 0.9986366741528004
+      },
+      "1": {
+        "r2": 0.8782207462224537,
+        "full_general_r2": 0.9993502243326148
+      },
+      "2": {
+        "r2": 0.9200631564552466,
+        "full_general_r2": 0.9995127195752967
+      },
+      "3": {
+        "r2": 0.9068450549762178,
+        "full_general_r2": 0.999691559670064
+      },
+      "4": {
+        "r2": 0.7258047283236968,
+        "full_general_r2": 0.9959730892625082
+      },
+      "5": {
+        "r2": 0.667211866947067,
+        "full_general_r2": 0.9921333980930945
+      }
+    },
+    "retention": 0.822517588699276
+  },
+  {
+    "seed": 1,
+    "method": "whitened",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed1.pt",
+    "checkpoint_sha256": "d8996db9d02eb97071141f3e519c95e9207c8a21c579732d77348ed6d1998356",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed1_whitened.pt",
+    "mask_sha256": "234f7e5c7dc113b0818faceb691346493ec238d34a9a060fb6c7f506975ee68e",
+    "op_scores": {
+      "0": {
+        "r2": 0.9184535118489068,
+        "full_general_r2": 0.9986366741528004
+      },
+      "1": {
+        "r2": 0.9525960128035648,
+        "full_general_r2": 0.9993502243326148
+      },
+      "2": {
+        "r2": 0.9731738487988678,
+        "full_general_r2": 0.9995127195752967
+      },
+      "3": {
+        "r2": 0.9667422139020222,
+        "full_general_r2": 0.999691559670064
+      },
+      "4": {
+        "r2": 0.8307482028507392,
+        "full_general_r2": 0.9959730892625082
+      },
+      "5": {
+        "r2": 0.6602148255252563,
+        "full_general_r2": 0.9921333980930945
+      }
+    },
+    "retention": 0.8836547692882263
+  },
+  {
+    "seed": 1,
+    "method": "random",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed1.pt",
+    "checkpoint_sha256": "d8996db9d02eb97071141f3e519c95e9207c8a21c579732d77348ed6d1998356",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed1_random.pt",
+    "mask_sha256": "d9973ccfefa65069178e41fc227f1145adf319da96be48e0f3aa583c0b6245cf",
+    "op_scores": {
+      "0": {
+        "r2": 0.9005531658010006,
+        "full_general_r2": 0.9986366741528004
+      },
+      "1": {
+        "r2": 0.9439306118828442,
+        "full_general_r2": 0.9993502243326148
+      },
+      "2": {
+        "r2": 0.898752099499565,
+        "full_general_r2": 0.9995127195752967
+      },
+      "3": {
+        "r2": 0.9397265969302936,
+        "full_general_r2": 0.999691559670064
+      },
+      "4": {
+        "r2": 0.7714473511158046,
+        "full_general_r2": 0.9959730892625082
+      },
+      "5": {
+        "r2": 0.5591318924859163,
+        "full_general_r2": 0.9921333980930945
+      }
+    },
+    "retention": 0.8355902862859041
+  },
+  {
+    "seed": 2,
+    "method": "activation",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed2.pt",
+    "checkpoint_sha256": "0c9b7c9a2ec1f2478968a584dd0ba6a1ace5efb60a64cb310a52f132339da190",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed2_activation.pt",
+    "mask_sha256": "c2b2e1db67c383275a7931087c2dda5446a376f7e2767f012df24d157900ea79",
+    "op_scores": {
+      "0": {
+        "r2": 0.9058320006898335,
+        "full_general_r2": 0.9986894329191336
+      },
+      "1": {
+        "r2": 0.9756794582659113,
+        "full_general_r2": 0.9994545663038293
+      },
+      "2": {
+        "r2": 0.972592224960719,
+        "full_general_r2": 0.9994001633919734
+      },
+      "3": {
+        "r2": 0.9585253729104992,
+        "full_general_r2": 0.9996258256775975
+      },
+      "4": {
+        "r2": 0.8518236944967051,
+        "full_general_r2": 0.9964758861947736
+      },
+      "5": {
+        "r2": 0.6901104650065923,
+        "full_general_r2": 0.9940895332728293
+      }
+    },
+    "retention": 0.8924272027217101
+  },
+  {
+    "seed": 2,
+    "method": "whitened",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed2.pt",
+    "checkpoint_sha256": "0c9b7c9a2ec1f2478968a584dd0ba6a1ace5efb60a64cb310a52f132339da190",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed2_whitened.pt",
+    "mask_sha256": "b7c1e4654acca3224617c2292fe213f2b19cf0df9d980771f4b6d68f6604e413",
+    "op_scores": {
+      "0": {
+        "r2": 0.8972158003224788,
+        "full_general_r2": 0.9986894329191336
+      },
+      "1": {
+        "r2": 0.9542593081126999,
+        "full_general_r2": 0.9994545663038293
+      },
+      "2": {
+        "r2": 0.9670334340954797,
+        "full_general_r2": 0.9994001633919734
+      },
+      "3": {
+        "r2": 0.8468877771531865,
+        "full_general_r2": 0.9996258256775975
+      },
+      "4": {
+        "r2": 0.7976489464443384,
+        "full_general_r2": 0.9964758861947736
+      },
+      "5": {
+        "r2": 0.5560265070807469,
+        "full_general_r2": 0.9940895332728293
+      }
+    },
+    "retention": 0.8365119622014884
+  },
+  {
+    "seed": 2,
+    "method": "random",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed2.pt",
+    "checkpoint_sha256": "0c9b7c9a2ec1f2478968a584dd0ba6a1ace5efb60a64cb310a52f132339da190",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed2_random.pt",
+    "mask_sha256": "be3ded8fe3b18149cfef8bcbd43123e2f7dec88ab3ef69a9c0ad21c047de7bba",
+    "op_scores": {
+      "0": {
+        "r2": 0.7808088205382381,
+        "full_general_r2": 0.9986894329191336
+      },
+      "1": {
+        "r2": 0.8505211845837668,
+        "full_general_r2": 0.9994545663038293
+      },
+      "2": {
+        "r2": 0.9198984035568631,
+        "full_general_r2": 0.9994001633919734
+      },
+      "3": {
+        "r2": 0.828154137005367,
+        "full_general_r2": 0.9996258256775975
+      },
+      "4": {
+        "r2": 0.6592600005710495,
+        "full_general_r2": 0.9964758861947736
+      },
+      "5": {
+        "r2": 0.43319550205585666,
+        "full_general_r2": 0.9940895332728293
+      }
+    },
+    "retention": 0.7453063413851901
+  },
+  {
+    "seed": 3,
+    "method": "activation",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed3.pt",
+    "checkpoint_sha256": "5b1f6fee8e88d274aad717ca1c7dadf5df2564db993ab76ef2a622c5e03a76ef",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed3_activation.pt",
+    "mask_sha256": "2bb523d196b49745f9883b1026f58cdbf1d1d438458d334774657db9660aa9ad",
+    "op_scores": {
+      "0": {
+        "r2": 0.9047700801684088,
+        "full_general_r2": 0.9986374886441906
+      },
+      "1": {
+        "r2": 0.9077048412011512,
+        "full_general_r2": 0.9993835324191825
+      },
+      "2": {
+        "r2": 0.9510776499351744,
+        "full_general_r2": 0.9995353476832041
+      },
+      "3": {
+        "r2": 0.9292326003938306,
+        "full_general_r2": 0.999201576804921
+      },
+      "4": {
+        "r2": 0.9013979531288703,
+        "full_general_r2": 0.9970690975164329
+      },
+      "5": {
+        "r2": 0.7509356892664907,
+        "full_general_r2": 0.9945579037039016
+      }
+    },
+    "retention": 0.8908531356823209
+  },
+  {
+    "seed": 3,
+    "method": "whitened",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed3.pt",
+    "checkpoint_sha256": "5b1f6fee8e88d274aad717ca1c7dadf5df2564db993ab76ef2a622c5e03a76ef",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed3_whitened.pt",
+    "mask_sha256": "fbad4cd27b3623c976cdca59187cb5144d6da84d9f66372976acac228cbe1f7c",
+    "op_scores": {
+      "0": {
+        "r2": 0.6685927936437401,
+        "full_general_r2": 0.9986374886441906
+      },
+      "1": {
+        "r2": 0.9431524850637995,
+        "full_general_r2": 0.9993835324191825
+      },
+      "2": {
+        "r2": 0.8297376927719889,
+        "full_general_r2": 0.9995353476832041
+      },
+      "3": {
+        "r2": 0.9441900066537363,
+        "full_general_r2": 0.999201576804921
+      },
+      "4": {
+        "r2": 0.8856899186626315,
+        "full_general_r2": 0.9970690975164329
+      },
+      "5": {
+        "r2": 0.7340609054300373,
+        "full_general_r2": 0.9945579037039016
+      }
+    },
+    "retention": 0.834237300370989
+  },
+  {
+    "seed": 3,
+    "method": "random",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed3.pt",
+    "checkpoint_sha256": "5b1f6fee8e88d274aad717ca1c7dadf5df2564db993ab76ef2a622c5e03a76ef",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed3_random.pt",
+    "mask_sha256": "cdfc34a39a5cb20f6ac79b6f936e88a916c3c7ae53bebde275d4c7253a8d123f",
+    "op_scores": {
+      "0": {
+        "r2": 0.7688654198681169,
+        "full_general_r2": 0.9986374886441906
+      },
+      "1": {
+        "r2": 0.7971983356805774,
+        "full_general_r2": 0.9993835324191825
+      },
+      "2": {
+        "r2": 0.9009969787578764,
+        "full_general_r2": 0.9995353476832041
+      },
+      "3": {
+        "r2": 0.9410156842724562,
+        "full_general_r2": 0.999201576804921
+      },
+      "4": {
+        "r2": 0.7006483910373298,
+        "full_general_r2": 0.9970690975164329
+      },
+      "5": {
+        "r2": 0.5441442204232603,
+        "full_general_r2": 0.9945579037039016
+      }
+    },
+    "retention": 0.7754781716732695
+  },
+  {
+    "seed": 4,
+    "method": "activation",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed4.pt",
+    "checkpoint_sha256": "ca7e14e25f900287eb194a4baa0dde7970b7afdd13994edcafe35bb81f160d18",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed4_activation.pt",
+    "mask_sha256": "cc7062ff174d1fbfe5450143690856f7216f1c020728cdc7541d20a3c61cc722",
+    "op_scores": {
+      "0": {
+        "r2": 0.9163799619345614,
+        "full_general_r2": 0.998852715264172
+      },
+      "1": {
+        "r2": 0.9336468099250117,
+        "full_general_r2": 0.9993473072273047
+      },
+      "2": {
+        "r2": 0.9543618218890975,
+        "full_general_r2": 0.9995061482498151
+      },
+      "3": {
+        "r2": 0.9466528541548481,
+        "full_general_r2": 0.9996634899703138
+      },
+      "4": {
+        "r2": 0.8770171107756637,
+        "full_general_r2": 0.9972175782721273
+      },
+      "5": {
+        "r2": 0.8496152980917497,
+        "full_general_r2": 0.9954272761575642
+      }
+    },
+    "retention": 0.9129456427951553
+  },
+  {
+    "seed": 4,
+    "method": "whitened",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed4.pt",
+    "checkpoint_sha256": "ca7e14e25f900287eb194a4baa0dde7970b7afdd13994edcafe35bb81f160d18",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed4_whitened.pt",
+    "mask_sha256": "6d65576b783134ecf0eb3bc15eb80e7a125b1bd27ec5c2336b5426636a9afcf6",
+    "op_scores": {
+      "0": {
+        "r2": 0.8936062697073427,
+        "full_general_r2": 0.998852715264172
+      },
+      "1": {
+        "r2": 0.9235155007514739,
+        "full_general_r2": 0.9993473072273047
+      },
+      "2": {
+        "r2": 0.6992386278415148,
+        "full_general_r2": 0.9995061482498151
+      },
+      "3": {
+        "r2": 0.871025131528452,
+        "full_general_r2": 0.9996634899703138
+      },
+      "4": {
+        "r2": 0.8279110477360847,
+        "full_general_r2": 0.9972175782721273
+      },
+      "5": {
+        "r2": 0.775289914670504,
+        "full_general_r2": 0.9954272761575642
+      }
+    },
+    "retention": 0.831764415372562
+  },
+  {
+    "seed": 4,
+    "method": "random",
+    "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed4.pt",
+    "checkpoint_sha256": "ca7e14e25f900287eb194a4baa0dde7970b7afdd13994edcafe35bb81f160d18",
+    "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed4_random.pt",
+    "mask_sha256": "6dbcdbaa605342f07d204b6c4a2613cbbc70faffee482f2b7a763350b5edbe27",
+    "op_scores": {
+      "0": {
+        "r2": 0.8399728760155427,
+        "full_general_r2": 0.998852715264172
+      },
+      "1": {
+        "r2": 0.9197990948146155,
+        "full_general_r2": 0.9993473072273047
+      },
+      "2": {
+        "r2": 0.8059019219457341,
+        "full_general_r2": 0.9995061482498151
+      },
+      "3": {
+        "r2": 0.903944236137334,
+        "full_general_r2": 0.9996634899703138
+      },
+      "4": {
+        "r2": 0.8960836676300274,
+        "full_general_r2": 0.9972175782721273
+      },
+      "5": {
+        "r2": 0.7835195457886629,
+        "full_general_r2": 0.9954272761575642
+      }
+    },
+    "retention": 0.8582035570553194
+  }
+]

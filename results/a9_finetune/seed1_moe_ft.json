@@ -1,0 +1,71 @@
+{
+  "arm": "moe_ft",
+  "backend": {
+    "checkpoint_sha256": "04352d5957e888550719762a22ed9017432a2d62e0b7525219616633dc122619",
+    "epoch": 40,
+    "mask_sha256": "b9e3c31350d9f67313a3e30b3f0482da6ed1b3354cc832c3d91949bad722a85f",
+    "parent_checkpoint": "phase1_general_seed1.pt",
+    "parent_checkpoint_sha256": "d8996db9d02eb97071141f3e519c95e9207c8a21c579732d77348ed6d1998356"
+  },
+  "backend_lr": 0.001,
+  "backend_trainable_coordinates": 62082,
+  "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a9_finetune/seed1/moe_ft.pt",
+  "checkpoint_sha256": "dde742592dd12163bec265e7e2d9e088ac0fe4ca9c7501d82e8db0bcc9802da0",
+  "depths": {
+    "2": {
+      "fvu": 0.004213118873923727,
+      "log10_fvu": -2.3753962870016148,
+      "r2": 0.9957868811260763
+    },
+    "3": {
+      "fvu": 0.005130166227072741,
+      "log10_fvu": -2.289868562698934,
+      "r2": 0.9948698337729273
+    },
+    "4": {
+      "fvu": 0.006728659243309343,
+      "log10_fvu": -2.17207146493524,
+      "r2": 0.9932713407566907
+    },
+    "6": {
+      "fvu": 0.01149073940793266,
+      "log10_fvu": -1.9396520243619286,
+      "r2": 0.9885092605920673
+    },
+    "8": {
+      "fvu": 0.0147581569923525,
+      "log10_fvu": -1.8309678740866262,
+      "r2": 0.9852418430076475
+    }
+  },
+  "device": "mps",
+  "epochs": 10,
+  "experiment_id": "bhna_v1_a9_incontext_finetune",
+  "final_train_loss": 0.0014613033153180247,
+  "finetune": true,
+  "k": 4,
+  "n_eval": 4000,
+  "n_train": 60000,
+  "op_accuracy": {
+    "0": 0.9994999766349792,
+    "1": 1.0,
+    "2": 0.9994999766349792,
+    "3": 0.999750018119812,
+    "4": 0.9984999895095825,
+    "5": 0.0
+  },
+  "op_accuracy_mean": 0.8328749934832255,
+  "per_op_r2": {
+    "0": 0.9997146456134577,
+    "1": 0.99983178792998,
+    "2": 0.999818108439567,
+    "3": 0.9998971299049689,
+    "4": 0.9945007186222077,
+    "5": 0.9945571700716905
+  },
+  "seed": 1,
+  "slope": 0.09492497066734515,
+  "tiny": false,
+  "updates": 14070,
+  "wall_time_s": 61.94923358300002
+}

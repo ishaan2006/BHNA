@@ -1,0 +1,4 @@
+# A-IMPL
+Create bhna/anchor.py and focused tests implementing both anchors in §5.4. Fixed shared Q, unit LayerNorm, 64 reference anchors, save/reload state. Report orthogonality, gradients, same-seed determinism and rotated-reference invariance.
+
+Create the requested files from scratch in your child worktree. Read campaign/{DESIGN,DECISIONS,PREREG}.md and relevant sections of ORCA_BHNA_COORDINATOR_PROMPT.md. Set PYTHONPATH=$PWD and verify /Users/ishaandixit/interesting_project/.venv/bin/python imports bhna from this worktree. Canonical checkpoints and shared admission queue live under /Users/ishaandixit/interesting_project/bhna. Use P1/P2 APIs as applicable, accept --checkpoint-dir and --results-dir. No Phase 1 writes, no held-out training/selection. Do not invent research data. Commit all scoped edits, run focused verification, report evidence, actual commands, commit IDs and open items via worker_done. Nonzero validation fails the lane.

@@ -1,0 +1,78 @@
+{
+  "arm": "spec_ft",
+  "backend": {
+    "checkpoint_sha256": {
+      "0": "4fcb3d2eafd240d7bd92b74733a7230a3b966f1d0d4750daddac5163e692b31f",
+      "1": "a5a05142f579cf094ec5710c26226947a2629a0cedb3d4191dddff26e4b4f1fa",
+      "2": "0ee9f2f54205c00dbbeafd692d64abf1e53961232c626dd8b614321f2211d7c7",
+      "3": "6a24d6b9b2476b956fae2f6c5738167a2b15f3fc4fb09b7bc2fd53f8c23c955c",
+      "4": "301b5dfba714f052ee5ebf1b8bd7ab352058481a3f459aa3cecbf07eaeb6d6ba",
+      "5": "df08b3a1d1f8f49f4a058239228f022deb5ffcebced080efcaaf6aab171ccb47"
+    },
+    "epoch": 40,
+    "mask_sha256": "70af40b5e0209a0d04b42b0a8d4422b93d72276d3810a1fb7ab57a22fecb2092",
+    "parent_checkpoint": "phase1_general_seed5.pt",
+    "parent_checkpoint_sha256": "77fe5fea62696a3f0d8e2eb30a8d43d3babac62652ae112414d5a3850b49d7b8"
+  },
+  "backend_lr": 0.001,
+  "backend_trainable_coordinates": 61920,
+  "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a9_finetune/seed5/spec_ft.pt",
+  "checkpoint_sha256": "98ab64b79082a77689ac693f9394e7ed43aeb9dad6c3821468f8007aa054a5fd",
+  "depths": {
+    "2": {
+      "fvu": 0.0008849828216412892,
+      "log10_fvu": -3.0530651592895226,
+      "r2": 0.9991150171783587
+    },
+    "3": {
+      "fvu": 0.0021508697372633057,
+      "log10_fvu": -2.66738589091463,
+      "r2": 0.9978491302627367
+    },
+    "4": {
+      "fvu": 0.0024987115451819975,
+      "log10_fvu": -2.602283876553175,
+      "r2": 0.997501288454818
+    },
+    "6": {
+      "fvu": 0.0030445363847407814,
+      "log10_fvu": -2.5164788313983486,
+      "r2": 0.9969554636152592
+    },
+    "8": {
+      "fvu": 0.0051185105105984174,
+      "log10_fvu": -2.290856400574876,
+      "r2": 0.9948814894894016
+    }
+  },
+  "device": "mps",
+  "epochs": 10,
+  "experiment_id": "bhna_v1_a9_incontext_finetune",
+  "final_train_loss": 0.00031283167924030497,
+  "finetune": true,
+  "k": 4,
+  "n_eval": 4000,
+  "n_train": 60000,
+  "op_accuracy": {
+    "0": 1.0,
+    "1": 0.9994999766349792,
+    "2": 0.9992499947547913,
+    "3": 0.999750018119812,
+    "4": 0.9972500205039978,
+    "5": 0.9944999814033508
+  },
+  "op_accuracy_mean": 0.9983749985694885,
+  "per_op_r2": {
+    "0": 0.9997685348907805,
+    "1": 0.9998903207667794,
+    "2": 0.9999027440953417,
+    "3": 0.9999178867563582,
+    "4": 0.9991047300401916,
+    "5": 0.9983023672146137
+  },
+  "seed": 5,
+  "slope": 0.10582651032912953,
+  "tiny": false,
+  "updates": 14070,
+  "wall_time_s": 188.0155638330034
+}

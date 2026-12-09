@@ -1,0 +1,22 @@
+{
+  "checkpoint_path": "checkpoints/a11_auto/seed4/op1_w10.pt",
+  "checkpoint_sha256": "2a202e53360127ffe0cf7c2100728f298c2f286e03e103dfc829d930eff3ca51",
+  "device": "mps",
+  "epoch": 40,
+  "eval_atomic_r2": 0.9998808849127493,
+  "experiment_id": "bhna_v1_a11_auto_alloc",
+  "mask_sha256": "cc7062ff174d1fbfe5450143690856f7216f1c020728cdc7541d20a3c61cc722",
+  "op": 1,
+  "parent_checkpoint_sha256": "ca7e14e25f900287eb194a4baa0dde7970b7afdd13994edcafe35bb81f160d18",
+  "private": [
+    160,
+    170
+  ],
+  "seed": 4,
+  "tiny": false,
+  "train_loss": 0.00013426122233331045,
+  "val_atomic_r2": 0.9998716124041384,
+  "val_fvu": 0.0001283875958616454,
+  "wall_time_s": 39.32728562500051,
+  "width": 10
+}

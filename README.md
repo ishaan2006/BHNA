@@ -10,6 +10,8 @@ I trained neural networks to compose up to eight operations on four-dimensional 
 
 An allocation of 20 units for each of four easier operations and 80 for each of two harder ones beat the tuned dense baseline by 0.17 on the log₁₀ unexplained-variance scale. All four preregistered replication comparisons retained their verdict on five fresh seeds without retuning. Choosing widths automatically from validation error subsequently matched or slightly improved on the hand allocation.
 
+![Performance by operator-chain depth](paper/generated/findings_depth.png)
+
 ## Experiments
 
 The task has six atomic operations on vectors in ℝ⁴: rotate, scale, shear, translate, project and reflect. A model applies them step by step along chains of depth 2–8. Accuracy is reported as log₁₀ of the fraction of unexplained variance (lower is better). Every contrast is paired across 5–10 seeds. A difference counts only if it is at most −0.1 with one-sided p < 0.05, or if its 90% interval falls within ±0.1 (equivalence).

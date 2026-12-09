@@ -1,0 +1,2 @@
+# E1 independent review
+Review current E1 in /Users/ishaandixit/orca/workspaces/bhna/bhna-e1-impl against all prereg and operational details. Check per-op eval targets, true-vs-pred order, independent fit/evaluation, domains, per-row hashes. Known fixes already dispatched: full covariance whitening, canonical provenance + numeric CI selection. Identify any additional blockers. Report file:line and evidence, read only.

@@ -1,0 +1,1686 @@
+{
+  "rule": "Among common epochs where all six validation R2 >= 0.98, maximize mean validation R2; ties favor earlier epoch. Eval is confirmatory only.",
+  "overall_gate": {
+    "passed": true,
+    "reason": "all five seeds selected and confirmed"
+  },
+  "all_epochs": [
+    {
+      "seed": 0,
+      "epoch": 5,
+      "mean_val_atomic_r2": 0.9988648353630775,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9990916120401073,
+          "eval_atomic_r2": 0.9990972152013674,
+          "anchored_norm": 7.999979496002197,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op0/ep5.pt",
+          "checkpoint_sha256": "b734c5ac65bc8e2ddfbd51d960c19a3c789fe34655e579cd1c3e03d693e1f5c6"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9997909383119841,
+          "eval_atomic_r2": 0.9998117160761631,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op1/ep5.pt",
+          "checkpoint_sha256": "5d2b365fa6cea8afe9fb298f5b092998a318a066fb649fdbc243afa01f19a650"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9998415381730907,
+          "eval_atomic_r2": 0.9998275923437642,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op2/ep5.pt",
+          "checkpoint_sha256": "b2a16dcea5715ab5a4883ec9311c371c6ba3f2af04c19884b592ffb5956ae9fe"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.999887760338952,
+          "eval_atomic_r2": 0.9998933089913427,
+          "anchored_norm": 7.999980449676514,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op3/ep5.pt",
+          "checkpoint_sha256": "99cd161179f62383b9808be645e1dc51bb4c5c5ff829375072494e4fdd109a0b"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9980727352553527,
+          "eval_atomic_r2": 0.9982117939403844,
+          "anchored_norm": 7.999979496002197,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op4/ep5.pt",
+          "checkpoint_sha256": "2f4d715ecee3869fa374697af8f01732f28b0ed84039ab9ee31ac45dc0ca5dd1"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9965044280589781,
+          "eval_atomic_r2": 0.9963624460922486,
+          "anchored_norm": 7.999973297119141,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op5/ep5.pt",
+          "checkpoint_sha256": "693f0158fa2ae3296dbea64b39d33dcbe8db0649fa602584b37066c7460d434e"
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "epoch": 10,
+      "mean_val_atomic_r2": 0.9993034870312516,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9993459682140708,
+          "eval_atomic_r2": 0.9993489920449005,
+          "anchored_norm": 7.999980449676514,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op0/ep10.pt",
+          "checkpoint_sha256": "e89b7696d46a1353f9d6e97f009d778ca864422d4305c236970fbbcaa7a23df7"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9998771088540838,
+          "eval_atomic_r2": 0.9998860157795709,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op1/ep10.pt",
+          "checkpoint_sha256": "783b527a529ab6c31e99021b2da53984b2a8bfe98181208c760de4306feff3db"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9998990345509472,
+          "eval_atomic_r2": 0.9998923398600987,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op2/ep10.pt",
+          "checkpoint_sha256": "30a78850f6e1d6f4166fee65781b2ab0a29a1f6106ce1044891b4b6933270bbb"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999300972891784,
+          "eval_atomic_r2": 0.99993259994437,
+          "anchored_norm": 7.999980926513672,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op3/ep10.pt",
+          "checkpoint_sha256": "45116a8c7572cf80c8ff361bd8a0dba7d734f4793afd467466e513fc8012a3a6"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9988623090977368,
+          "eval_atomic_r2": 0.9989675274668017,
+          "anchored_norm": 7.99998140335083,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op4/ep10.pt",
+          "checkpoint_sha256": "d6b1200e8aa2d6798a05d6763976e10caf2596af1bf500e21cc0f555d6008081"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.997906404181493,
+          "eval_atomic_r2": 0.9979048543049833,
+          "anchored_norm": 7.999978542327881,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op5/ep10.pt",
+          "checkpoint_sha256": "c1c327a3a30510147d505d8037591f15fa0b0c627b82c2198c5b9b0b8d760181"
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "epoch": 15,
+      "mean_val_atomic_r2": 0.9995137145204348,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9994627659446452,
+          "eval_atomic_r2": 0.9994636881173823,
+          "anchored_norm": 7.999980926513672,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op0/ep15.pt",
+          "checkpoint_sha256": "afdc2544fbdc219feab39e1bc9c7b26c62faa427295f6ce3b01dbaa9935dd948"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9998976234149098,
+          "eval_atomic_r2": 0.9999044206270898,
+          "anchored_norm": 7.999985218048096,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op1/ep15.pt",
+          "checkpoint_sha256": "dda6742a19bece9dc80d76b8d03ace47de7470351dfa2d9306fd7e6be3140741"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999264615741346,
+          "eval_atomic_r2": 0.9999216492032764,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op2/ep15.pt",
+          "checkpoint_sha256": "4f4fcda08efbee29e4839e5305f8d0a18f706b2f829608c5dea02c589f8254f2"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999455834552862,
+          "eval_atomic_r2": 0.9999479005244453,
+          "anchored_norm": 7.99998140335083,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op3/ep15.pt",
+          "checkpoint_sha256": "ce3d7827c82641fab8edd6703f16f6eaae5b82c7440e5bb33d07630ddd0c2993"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.999227798560438,
+          "eval_atomic_r2": 0.9992980601830843,
+          "anchored_norm": 7.999983310699463,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op4/ep15.pt",
+          "checkpoint_sha256": "107b1101bb8403d029eaaac58f743a7370450edce1ced1069192a52015dbc1ff"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.998622054173195,
+          "eval_atomic_r2": 0.9986741034483102,
+          "anchored_norm": 7.999980926513672,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op5/ep15.pt",
+          "checkpoint_sha256": "e3e749da32ee56bfe6d433e7d8f94e58c7be60d4e1ca911a627dfd184a2573b3"
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "epoch": 25,
+      "mean_val_atomic_r2": 0.9996638966586865,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9995854327291894,
+          "eval_atomic_r2": 0.9995925957704117,
+          "anchored_norm": 7.9999823570251465,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op0/ep25.pt",
+          "checkpoint_sha256": "612ef199012620189021c3753a50ed46a893e0928b33a0d229ef33092ef90e61"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9999355546557465,
+          "eval_atomic_r2": 0.9999404559603429,
+          "anchored_norm": 7.999985218048096,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op1/ep25.pt",
+          "checkpoint_sha256": "94917cf85b3eacc384964ceb1842730b5fd5b3bc1271129cb188bc2738b29ad5"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999362485030704,
+          "eval_atomic_r2": 0.9999313169555935,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op2/ep25.pt",
+          "checkpoint_sha256": "073b679b9ff7f570f59588a13f25e84a71cd8e4fa4fb3f43dbf229f310737139"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999662446650074,
+          "eval_atomic_r2": 0.9999690538251721,
+          "anchored_norm": 7.999983787536621,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op3/ep25.pt",
+          "checkpoint_sha256": "8b6ea737d7bf6f872f5110bffb46d0c5f57eb89a5f43e121319ff3dd551f2a54"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9995132255218526,
+          "eval_atomic_r2": 0.9995669744151977,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op4/ep25.pt",
+          "checkpoint_sha256": "df231db961ade4abe9593effdd189d715d353e5846e77d114ea073bc49651cb5"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9990466738772528,
+          "eval_atomic_r2": 0.9990905455349479,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op5/ep25.pt",
+          "checkpoint_sha256": "db49abcea6a02839a765a0585fca72552e8663180d95691c72c1bc831bfa400b"
+        }
+      ]
+    },
+    {
+      "seed": 0,
+      "epoch": 40,
+      "mean_val_atomic_r2": 0.9997707735859079,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9996698730381801,
+          "eval_atomic_r2": 0.9996790050339054,
+          "anchored_norm": 7.999983310699463,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op0/ep40.pt",
+          "checkpoint_sha256": "5bfd8a9b5bc879295e30478decc36751c533ed9df683414bc9d8f814e2c62b91"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9999501891423906,
+          "eval_atomic_r2": 0.9999545159108153,
+          "anchored_norm": 7.99998664855957,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op1/ep40.pt",
+          "checkpoint_sha256": "b85656899c8262544f9aeb9e4f41104f64429cf855bf9a5d1dd6a535221b384d"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999600029314487,
+          "eval_atomic_r2": 0.9999561641948691,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op2/ep40.pt",
+          "checkpoint_sha256": "f46c4e1052fb4adf123758d23525d039b713a078f2dbe3e6c5cb8472c8512bc6"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999740594697447,
+          "eval_atomic_r2": 0.9999760301258706,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op3/ep40.pt",
+          "checkpoint_sha256": "ad8d87a029a75cea017d45a2e9e0950ca05d1b5e28bbcbd1c75995d9c3c15157"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9996539450461934,
+          "eval_atomic_r2": 0.9997201647941101,
+          "anchored_norm": 7.999985694885254,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op4/ep40.pt",
+          "checkpoint_sha256": "88685c54b2a4b0bc9de148ba4c9ff072acbd01470697a02577d5bb94ede0b267"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9994165718874898,
+          "eval_atomic_r2": 0.9994469484756702,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op5/ep40.pt",
+          "checkpoint_sha256": "6a57fc3c2908de01b8f60d9f30b58ed9e928771eaca8ac2e96bee96d3e6bb758"
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "epoch": 5,
+      "mean_val_atomic_r2": 0.9987805904739989,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9991332834569481,
+          "eval_atomic_r2": 0.999160108600982,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op0/ep5.pt",
+          "checkpoint_sha256": "40e6a402fd08cff227fcd024b60860a106dfae41f56b018916aa05667ce230e8"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.999764231114294,
+          "eval_atomic_r2": 0.999778576936059,
+          "anchored_norm": 7.999980926513672,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op1/ep5.pt",
+          "checkpoint_sha256": "cf758913adfc1d3bf1abc59c6d60d47891a05408e2c6b9ccd642b8726f848e5e"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9997985180945692,
+          "eval_atomic_r2": 0.9997977392335387,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op2/ep5.pt",
+          "checkpoint_sha256": "a5dba19ea6dd466859fc5e9d53d11843da6c3c699b504bd9f6d405e5b5eee4e2"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9998729323204578,
+          "eval_atomic_r2": 0.9998733773815833,
+          "anchored_norm": 7.999973297119141,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op3/ep5.pt",
+          "checkpoint_sha256": "5ee58ae3177f02bd27399c5610e1d2bf2ac3f59af782b4981aed5ad09859c7fe"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9982356494744559,
+          "eval_atomic_r2": 0.9981283136554233,
+          "anchored_norm": 7.999971866607666,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op4/ep5.pt",
+          "checkpoint_sha256": "b01f554245871704bd11f29acf177ebd815d63ff5e672fd20ba8870a4558abd9"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.995878928383268,
+          "eval_atomic_r2": 0.9959953240989851,
+          "anchored_norm": 7.999967098236084,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op5/ep5.pt",
+          "checkpoint_sha256": "f9023f9ef93b676ec083dcca9a1de9576a9b28d1f736c51353b1eb67256f306f"
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "epoch": 10,
+      "mean_val_atomic_r2": 0.9991935248965932,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9993467081477518,
+          "eval_atomic_r2": 0.9993478734228604,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op0/ep10.pt",
+          "checkpoint_sha256": "b4640fd6e33be3bc8de129b425f2827858463d72ff121a853a42d7524bb182f2"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9998619660747291,
+          "eval_atomic_r2": 0.9998715459386632,
+          "anchored_norm": 7.9999823570251465,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op1/ep10.pt",
+          "checkpoint_sha256": "0d299fb40513277ed4806fd685205eed6045760b362662d0d7a66bb8a01caba2"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9998751151065872,
+          "eval_atomic_r2": 0.9998769185320554,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op2/ep10.pt",
+          "checkpoint_sha256": "db0a69a3baca21b93cc4f7bda2f96e3918847434d6d64774ad566a874149e71b"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999298457050445,
+          "eval_atomic_r2": 0.9999289652361438,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op3/ep10.pt",
+          "checkpoint_sha256": "3ebe15cc8f9fe94572b2edda1fc0c27c0c43a4102371cd71bd3c7551083dbf73"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9987037959792676,
+          "eval_atomic_r2": 0.9987201812839686,
+          "anchored_norm": 7.9999775886535645,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op4/ep10.pt",
+          "checkpoint_sha256": "aa15d2636ac91890ff160dd0a5adb1f2bf3dcb3b3d80597141e9e0fa537722d2"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9974437183661786,
+          "eval_atomic_r2": 0.9975293717825278,
+          "anchored_norm": 7.999973773956299,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op5/ep10.pt",
+          "checkpoint_sha256": "045f94b96469bb2e56eb7a53edbbe3883bd0d3c916b0b81d613d23372a21444a"
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "epoch": 15,
+      "mean_val_atomic_r2": 0.9994184576073842,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9994346961812595,
+          "eval_atomic_r2": 0.9994253951189556,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op0/ep15.pt",
+          "checkpoint_sha256": "149aff0be405454a667513387f633a45ab375736f8f4b172cb472b050ea4cdfb"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9998797435336934,
+          "eval_atomic_r2": 0.9998866080241274,
+          "anchored_norm": 7.999983310699463,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op1/ep15.pt",
+          "checkpoint_sha256": "5854f7a06ab25a780e1172ce46f020f35199bc61fe6ae29ecdbd791c8ef7a3a6"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9998952241034241,
+          "eval_atomic_r2": 0.9998972003776808,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op2/ep15.pt",
+          "checkpoint_sha256": "ae403102c38380940b26983f07a42287a69fa664b5ad10963516dc6534b106cf"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999507378242876,
+          "eval_atomic_r2": 0.9999494980436523,
+          "anchored_norm": 7.9999775886535645,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op3/ep15.pt",
+          "checkpoint_sha256": "e1a172fe399fa09c3d637f07096dbb567708c789050937cc707e8782d2488885"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9992359963190819,
+          "eval_atomic_r2": 0.9992123690324889,
+          "anchored_norm": 7.999979496002197,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op4/ep15.pt",
+          "checkpoint_sha256": "ff6353284d5da85c2c7a47021c74210c0eb88765fe1e2f16d7eb15e1a8c150ca"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9981143476825585,
+          "eval_atomic_r2": 0.9981385967491613,
+          "anchored_norm": 7.999976634979248,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op5/ep15.pt",
+          "checkpoint_sha256": "3c52a279a05399e8e0c6c6eb4cb3e14c7262398a33a924a249563346b888719e"
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "epoch": 25,
+      "mean_val_atomic_r2": 0.9996263051475428,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9996231736689948,
+          "eval_atomic_r2": 0.9996213669522849,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op0/ep25.pt",
+          "checkpoint_sha256": "6d996883278344ea9d88f47e1c6323174a684505142cd24bed3f4c0a885f4fe5"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9999295752805727,
+          "eval_atomic_r2": 0.9999362264766478,
+          "anchored_norm": 7.999983787536621,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op1/ep25.pt",
+          "checkpoint_sha256": "2b0ecbf2ad8c5eee1e3eae62aeab2972b62e3e105db92cf5e1f6374d9cfe214c"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999449207728276,
+          "eval_atomic_r2": 0.9999462862851137,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op2/ep25.pt",
+          "checkpoint_sha256": "8137535cd7e46ca3a48135e6293e71750bf42109a1f653dbfe1c8ff660206330"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999665558726284,
+          "eval_atomic_r2": 0.9999661599057719,
+          "anchored_norm": 7.999980449676514,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op3/ep25.pt",
+          "checkpoint_sha256": "4757553828c14200d0c77d50de286549cb0cfa16783c4d822ba13ad7a0e66fbd"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9994580218060651,
+          "eval_atomic_r2": 0.9994231892194022,
+          "anchored_norm": 7.999981880187988,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op4/ep25.pt",
+          "checkpoint_sha256": "6ce649054d086d259594730b528fc08ced7bdcddec2b1d90f3902f2c59263e8f"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9988355834841681,
+          "eval_atomic_r2": 0.9988266289157588,
+          "anchored_norm": 7.999980449676514,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op5/ep25.pt",
+          "checkpoint_sha256": "9a8cf49e0041683b1f97f550a3ac30f624b8b3e2e34748e0e49e4d38ec84b608"
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "epoch": 40,
+      "mean_val_atomic_r2": 0.9997378395864204,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9996814817422714,
+          "eval_atomic_r2": 0.9996779387272322,
+          "anchored_norm": 7.9999775886535645,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op0/ep40.pt",
+          "checkpoint_sha256": "483b9795c0586d307984452f26cad33b4557b6a2ef0b57fc5ba7684b9acae344"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9999498258511791,
+          "eval_atomic_r2": 0.9999550698443616,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op1/ep40.pt",
+          "checkpoint_sha256": "17a3a0b6b0d1ec422f7b5f6785801faeff159e6214fdd9b64b3102ac0324719c"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999597552393605,
+          "eval_atomic_r2": 0.9999600019497816,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op2/ep40.pt",
+          "checkpoint_sha256": "534c594b83faf51b4a594d6e214d8a79506c1336ef02a331ccbf031762cef545"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999767574217859,
+          "eval_atomic_r2": 0.9999766132275755,
+          "anchored_norm": 7.999981880187988,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op3/ep40.pt",
+          "checkpoint_sha256": "65dfcf7e621657816b1b72839267504c5774c2344d6f9d1b87c33dd389394b02"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9996700619091407,
+          "eval_atomic_r2": 0.9996525457293248,
+          "anchored_norm": 7.9999823570251465,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op4/ep40.pt",
+          "checkpoint_sha256": "62fd486c4de099abfa94217f5e20011f35232c77bd4f9a10bcda14b4ba020359"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9991891553547841,
+          "eval_atomic_r2": 0.9991684215164564,
+          "anchored_norm": 7.999980926513672,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op5/ep40.pt",
+          "checkpoint_sha256": "5308fd33be0dc9091060630dda72f0ff543188e2d0d679818209739eb43a5a77"
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "epoch": 5,
+      "mean_val_atomic_r2": 0.9989124413511652,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.999224447779973,
+          "eval_atomic_r2": 0.9992070012108464,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op0/ep5.pt",
+          "checkpoint_sha256": "b3ce3d22d8a0d57cae8e7237bee9ae792bca8d0122a08b97821a1ac6ac05711d"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9997839525234277,
+          "eval_atomic_r2": 0.999778911236756,
+          "anchored_norm": 7.999980449676514,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op1/ep5.pt",
+          "checkpoint_sha256": "055a5e177afa67bc4ce144667f6ee8549d133dff3601c84318be5d551242b96b"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9997979344766948,
+          "eval_atomic_r2": 0.9998074167884928,
+          "anchored_norm": 7.99998140335083,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op2/ep5.pt",
+          "checkpoint_sha256": "ff96dc971758f33edfdd2201e0010f99b8750e1fe05d1483e1fe618bf9e63a3c"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9998941241720691,
+          "eval_atomic_r2": 0.9998975929329246,
+          "anchored_norm": 7.999972820281982,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op3/ep5.pt",
+          "checkpoint_sha256": "d606daf736713eeb64aee35a2cc33d78a60a2710f99f9a74c5c4d94bf8ab5bcc"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9985760950347116,
+          "eval_atomic_r2": 0.9985609314305555,
+          "anchored_norm": 7.9999566078186035,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op4/ep5.pt",
+          "checkpoint_sha256": "d3ddd5c4a74d809e6eaa7f3b956bc5373c7932cb807b2076f7e7b01941c2b75a"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9961980941201153,
+          "eval_atomic_r2": 0.9958541995148993,
+          "anchored_norm": 7.9999566078186035,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op5/ep5.pt",
+          "checkpoint_sha256": "9af0fe9559c5c54ced5b61c79dc90f62ed5e5e142ab25be386669d709c6a82dc"
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "epoch": 10,
+      "mean_val_atomic_r2": 0.9993313018438544,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9994634289935275,
+          "eval_atomic_r2": 0.9994299527120813,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op0/ep10.pt",
+          "checkpoint_sha256": "1cdbbdb311b8c04ff8b7cb7e5086dc38b6ccf898ffb0a8530705dab3f2c33c73"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9998901310044042,
+          "eval_atomic_r2": 0.9998916928825723,
+          "anchored_norm": 7.999980926513672,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op1/ep10.pt",
+          "checkpoint_sha256": "6b4fe2a4df6b07a02c1dc47443aea06bf79a67f47a11b8e3ad1d29d4bc34bfc9"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9998652799791586,
+          "eval_atomic_r2": 0.9998699223087565,
+          "anchored_norm": 7.9999823570251465,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op2/ep10.pt",
+          "checkpoint_sha256": "1094e970b511f85a2807055cdf5838bd07f4d3ba952fbd1f07632b07bb0193d1"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999440139410782,
+          "eval_atomic_r2": 0.9999446625200521,
+          "anchored_norm": 7.999976634979248,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op3/ep10.pt",
+          "checkpoint_sha256": "a9d04d42c2867473e90f8e279d41ec13483278acd4b88f3ba2033b698d44f54f"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9989216416584868,
+          "eval_atomic_r2": 0.9989136496236888,
+          "anchored_norm": 7.999963283538818,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op4/ep10.pt",
+          "checkpoint_sha256": "bcb56a409c680f5fd949093116e833be95a66fff6a82d58bf47d39ee57f824a1"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9979033154864713,
+          "eval_atomic_r2": 0.997539215696507,
+          "anchored_norm": 7.999965190887451,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op5/ep10.pt",
+          "checkpoint_sha256": "23134cf1c00f44927aee3cc072a05ee0ff24b957c6c5521e4238b2869313020e"
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "epoch": 15,
+      "mean_val_atomic_r2": 0.9994836691667088,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9995431419341496,
+          "eval_atomic_r2": 0.9995222964340793,
+          "anchored_norm": 7.9999775886535645,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op0/ep15.pt",
+          "checkpoint_sha256": "edb9e9b7fc34472052c66462e8e44d7160aa63539cfc638900db3c80d7cdc08f"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.999911115565751,
+          "eval_atomic_r2": 0.999909131532964,
+          "anchored_norm": 7.999983310699463,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op1/ep15.pt",
+          "checkpoint_sha256": "2ae0da3b7f744ed849357e87e5a0db600f74138863ae93f581bb56a75430e4ca"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999095611861474,
+          "eval_atomic_r2": 0.9999104902517535,
+          "anchored_norm": 7.999983310699463,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op2/ep15.pt",
+          "checkpoint_sha256": "b9eaac1c94268a4bc98e81557d01590abc85c8fcc865aa2fe60d4440d48f71a2"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999585388367199,
+          "eval_atomic_r2": 0.9999605227476598,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op3/ep15.pt",
+          "checkpoint_sha256": "efe7ec816db59b88bce549ee7227246529caece8fb23dde349fd3aba1eac9760"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9992768572966262,
+          "eval_atomic_r2": 0.999246342071742,
+          "anchored_norm": 7.999966621398926,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op4/ep15.pt",
+          "checkpoint_sha256": "1b12b462073e8dcb49546f0d558890031125bb258bb57880e58a0e8e58cab346"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9983028001808589,
+          "eval_atomic_r2": 0.998082294022028,
+          "anchored_norm": 7.9999680519104,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op5/ep15.pt",
+          "checkpoint_sha256": "b69add8f79aacb065e2da2a44e699d83f11f1c131538c441ea0bdea518fcaeb9"
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "epoch": 25,
+      "mean_val_atomic_r2": 0.9996469668173305,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.999670049878272,
+          "eval_atomic_r2": 0.999647635286979,
+          "anchored_norm": 7.999980449676514,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op0/ep25.pt",
+          "checkpoint_sha256": "066e9b23dec2f823d9aab732bd96f6d2b1d7ec649e875c5ca173749dfb25af65"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.999942352317141,
+          "eval_atomic_r2": 0.9999385919632899,
+          "anchored_norm": 7.999983787536621,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op1/ep25.pt",
+          "checkpoint_sha256": "9902fe4ba736e3219bfa7204c31ba61f95dfa479b4a213e4be30bb92f3b01084"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999313538440788,
+          "eval_atomic_r2": 0.9999326071407778,
+          "anchored_norm": 7.999983787536621,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op2/ep25.pt",
+          "checkpoint_sha256": "7ecde115f43f8d4c4f59baad77c3daee575457477b86dd7311b0a07e02a9452b"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999689622353751,
+          "eval_atomic_r2": 0.9999699297761061,
+          "anchored_norm": 7.999979019165039,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op3/ep25.pt",
+          "checkpoint_sha256": "6503fdc290242be76988090cf70df334e2f48f9c680a767115e72b20508a6883"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9995818297290988,
+          "eval_atomic_r2": 0.9995656222266517,
+          "anchored_norm": 7.999971389770508,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op4/ep25.pt",
+          "checkpoint_sha256": "8132b3d8d5de74f28d08f033d28240f17ebb07de69a6376f97b75635cd53acee"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9987872529000169,
+          "eval_atomic_r2": 0.9986531411214487,
+          "anchored_norm": 7.999973297119141,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op5/ep25.pt",
+          "checkpoint_sha256": "1981d35687a3d19d87111327e5c9a467f17a52f008c60cf2cf63a18ee4fad2b5"
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "epoch": 40,
+      "mean_val_atomic_r2": 0.9997847831537813,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9997481610225349,
+          "eval_atomic_r2": 0.9997330226930838,
+          "anchored_norm": 7.999980449676514,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op0/ep40.pt",
+          "checkpoint_sha256": "365aafc9b0111288468154c06a4bec6af38b835567cbeb661be5157d8346d8d9"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9999589169046925,
+          "eval_atomic_r2": 0.9999561501377128,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op1/ep40.pt",
+          "checkpoint_sha256": "cc83839aa502b30f1ae4133fd0ef4128bc98c9bfa59792e7681ae59b8ded94d7"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999460911043018,
+          "eval_atomic_r2": 0.9999475758891614,
+          "anchored_norm": 7.999983787536621,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op2/ep40.pt",
+          "checkpoint_sha256": "4395dbfb399b5d8da85b2c5b2a2c087035bb6692781f11ee3f752ffccad1a7f5"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999792643791713,
+          "eval_atomic_r2": 0.9999798891791479,
+          "anchored_norm": 7.999980449676514,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op3/ep40.pt",
+          "checkpoint_sha256": "83c370d407e423bfc4d858826e361046cbbee9270954d7e01a6716bb0b914b77"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.999737184355389,
+          "eval_atomic_r2": 0.999725018505542,
+          "anchored_norm": 7.999972820281982,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op4/ep40.pt",
+          "checkpoint_sha256": "632cd495715fbb0fb769b51a874762282ab5b6ca14077cf707b59e8dd59082b9"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9993390811565974,
+          "eval_atomic_r2": 0.999219874351086,
+          "anchored_norm": 7.999974727630615,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op5/ep40.pt",
+          "checkpoint_sha256": "b6f2f9082918c6eb031ebae8cf29fec9dce4162a01136a0d8677b2704d972376"
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "epoch": 5,
+      "mean_val_atomic_r2": 0.99869133132307,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9992050288961332,
+          "eval_atomic_r2": 0.9992297091124978,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op0/ep5.pt",
+          "checkpoint_sha256": "8b0d657c506e40af2d8967604b153de4e1e3470267d3ad3a5abeb72c8eda2a1a"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9996629755567441,
+          "eval_atomic_r2": 0.9996640186559559,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op1/ep5.pt",
+          "checkpoint_sha256": "0ebf2f940cd5c51c18c2019702a4a09398538b84c0905ee1bd5d43547dd7faa9"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9997780912636233,
+          "eval_atomic_r2": 0.9997811132059903,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op2/ep5.pt",
+          "checkpoint_sha256": "91552fd82541c7ac9ca68d516966c84f6715aadbf663917f3e926a5cebeaf12f"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9998694565066768,
+          "eval_atomic_r2": 0.9998679438849505,
+          "anchored_norm": 7.999976634979248,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op3/ep5.pt",
+          "checkpoint_sha256": "da8e392a894adc72f526fd1343e72093147de5dfba85c9fd0d419272c7c4c6bd"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.998053949693967,
+          "eval_atomic_r2": 0.9980857782287808,
+          "anchored_norm": 7.999968528747559,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op4/ep5.pt",
+          "checkpoint_sha256": "b6cafe604f1b69c3da912f4dd5c69b7a7ef81d31c234390a252cd0639c8e7d71"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9955784860212756,
+          "eval_atomic_r2": 0.9953740210952614,
+          "anchored_norm": 7.999965190887451,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op5/ep5.pt",
+          "checkpoint_sha256": "7ab0314a0aeb037e3045ae67f6ddb7167b43596cc26caca9245ce6de04847097"
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "epoch": 10,
+      "mean_val_atomic_r2": 0.9992046727941899,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.999390093780795,
+          "eval_atomic_r2": 0.9993956898383576,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op0/ep10.pt",
+          "checkpoint_sha256": "e905afc6d79e54507aff1db0b4d3768731787e93994f6c7b0d79d9b705d5c774"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.999795260071547,
+          "eval_atomic_r2": 0.9997950586907628,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op1/ep10.pt",
+          "checkpoint_sha256": "e0493d4eb5ed754b46da5a1ec2f167691f66d7f3f5449a6d5156f0f044bc0173"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.999875926645917,
+          "eval_atomic_r2": 0.999878832093845,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op2/ep10.pt",
+          "checkpoint_sha256": "72d58c8c60d1b20925b8f7134e2bdb47535d2274022b73ba2e68981e0d0fc2b8"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999209500593429,
+          "eval_atomic_r2": 0.9999184078130487,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op3/ep10.pt",
+          "checkpoint_sha256": "502f284a9da1413fdd037156f6dfa2a6ff6f1e2f2a741ce3e86c1c9e4ed7278b"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9990344034561477,
+          "eval_atomic_r2": 0.9991254435821707,
+          "anchored_norm": 7.999973297119141,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op4/ep10.pt",
+          "checkpoint_sha256": "1cd90a00d848e1ffceb042f0c09c4237f9f12e1b57d33dde5293df43f4642163"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.99721140275139,
+          "eval_atomic_r2": 0.9971002098935695,
+          "anchored_norm": 7.999972820281982,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op5/ep10.pt",
+          "checkpoint_sha256": "89556abcdeab19fa958f01bc58474bc58eeff6b50ddee509111a4d9904951d45"
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "epoch": 15,
+      "mean_val_atomic_r2": 0.9994169228045892,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.999525782646507,
+          "eval_atomic_r2": 0.999509543870808,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op0/ep15.pt",
+          "checkpoint_sha256": "d4d3e74fa32d3aab6632692d7230a68e1873a0caa344b3d5c224271df4fc4556"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9998611103477211,
+          "eval_atomic_r2": 0.9998587611475354,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op1/ep15.pt",
+          "checkpoint_sha256": "6f408582b9a874173fd0e8d422f9885b1b5a4ed04ac3d245413d274234f0ce90"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999069330241126,
+          "eval_atomic_r2": 0.9999069146537845,
+          "anchored_norm": 7.999984264373779,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op2/ep15.pt",
+          "checkpoint_sha256": "6e3d2310e100e68f8c84df33691d6196a4e2b61dddb1076f9a867a0155bae564"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999315052528877,
+          "eval_atomic_r2": 0.9999285976270771,
+          "anchored_norm": 7.999979496002197,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op3/ep15.pt",
+          "checkpoint_sha256": "38ae3d1d6e598cccf7889f9f18a004498447a8d6eaf8202c19232f8303393aa6"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.999312957251789,
+          "eval_atomic_r2": 0.9993134842444197,
+          "anchored_norm": 7.999976634979248,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op4/ep15.pt",
+          "checkpoint_sha256": "7655f925e787da74e35a35174f9dbe90483ba062003180fb7bb73fd090fec562"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.997963248304517,
+          "eval_atomic_r2": 0.9979978834867568,
+          "anchored_norm": 7.999975681304932,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op5/ep15.pt",
+          "checkpoint_sha256": "d35a7c1fae1b7e73ac6e2d6f86c2e873d42454f79fd7eddcab64f817f6e5e47e"
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "epoch": 25,
+      "mean_val_atomic_r2": 0.9996571293610224,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9996554503745145,
+          "eval_atomic_r2": 0.9996452638160931,
+          "anchored_norm": 7.9999775886535645,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op0/ep25.pt",
+          "checkpoint_sha256": "c787a85420e9f8ece5d52f2d1ac6bfbc357d3748c089d24d983fd3ea9358b92f"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.999903092335502,
+          "eval_atomic_r2": 0.9999002913256534,
+          "anchored_norm": 7.999985218048096,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op1/ep25.pt",
+          "checkpoint_sha256": "2f43c5dae9aafe04ef881f851d46bee353bac7e926072df313f35aa8841b1be2"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999344226152328,
+          "eval_atomic_r2": 0.9999361636665142,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op2/ep25.pt",
+          "checkpoint_sha256": "dc3e130da5fd00a431356b26d8aa5f2c9e100f16cc2aae1db4c7a69b771ab67f"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999608978193236,
+          "eval_atomic_r2": 0.9999599492558295,
+          "anchored_norm": 7.999980926513672,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op3/ep25.pt",
+          "checkpoint_sha256": "8f923cb961b081ae948fb72f5263f13ac79d50b6b60de87a866fd455afadb6e5"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9995768277518877,
+          "eval_atomic_r2": 0.9996092423566229,
+          "anchored_norm": 7.9999799728393555,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op4/ep25.pt",
+          "checkpoint_sha256": "fa82f001f5d2652826dc9e7621f4c7dd768d07fa8aec6491ae1a59e5f6702bfd"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9989120852696731,
+          "eval_atomic_r2": 0.998895417646484,
+          "anchored_norm": 7.999979019165039,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op5/ep25.pt",
+          "checkpoint_sha256": "16f2e59e8eab6e29ed2f7b0a09cafe5ed8ea9943d47bcf694dbcd88ac0e53e6a"
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "epoch": 40,
+      "mean_val_atomic_r2": 0.999761005065746,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9997138397390162,
+          "eval_atomic_r2": 0.999707522823925,
+          "anchored_norm": 7.999979496002197,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op0/ep40.pt",
+          "checkpoint_sha256": "ed608e1aba076bd99245617e844c6acee9e6ea19ce3d99048204f72ebe121066"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9999291405527538,
+          "eval_atomic_r2": 0.999926799197732,
+          "anchored_norm": 7.999985218048096,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op1/ep40.pt",
+          "checkpoint_sha256": "944a0ed46c431b31b8ca3fa7d52134c590be235b861a0988103dfe218a5103e6"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999469100022323,
+          "eval_atomic_r2": 0.9999476512788784,
+          "anchored_norm": 7.9999847412109375,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op2/ep40.pt",
+          "checkpoint_sha256": "4554d8f3f974d7354f4bfb998e98607c6a27b2e01e7e4a99a90c4fd16afb4605"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999727751204408,
+          "eval_atomic_r2": 0.9999716846131144,
+          "anchored_norm": 7.999983787536621,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op3/ep40.pt",
+          "checkpoint_sha256": "51e5f256030920f56e6b2031bc352b2c01ef2f27e289417e00747e74f373d814"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9997022438658884,
+          "eval_atomic_r2": 0.999735966220389,
+          "anchored_norm": 7.999980926513672,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op4/ep40.pt",
+          "checkpoint_sha256": "1d57ac3f1085f55126ecf8eee5e9b7ae7a749e311dcb0f32e0e97b32274a07ee"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9993011211141443,
+          "eval_atomic_r2": 0.9992689300309148,
+          "anchored_norm": 7.999980449676514,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op5/ep40.pt",
+          "checkpoint_sha256": "4ff0192f7721c57ff4e0c86225b8febece71606b89a040bc1ba06d50aad2baa6"
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "epoch": 5,
+      "mean_val_atomic_r2": 0.998762984402739,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9992097222419466,
+          "eval_atomic_r2": 0.9992021274849461,
+          "anchored_norm": 7.999965667724609,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op0/ep5.pt",
+          "checkpoint_sha256": "1e1d3c6b88fb8d5b2b7320971e60ada5a8b4405f118a6551007a8ebe75675259"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9997859159909036,
+          "eval_atomic_r2": 0.9997958308087223,
+          "anchored_norm": 7.999977111816406,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op1/ep5.pt",
+          "checkpoint_sha256": "468f8932b27e96310e122cdf69095ae15e3539e62e4e341abf28043a25a137e9"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9997719043443136,
+          "eval_atomic_r2": 0.9998122876217014,
+          "anchored_norm": 7.999980926513672,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op2/ep5.pt",
+          "checkpoint_sha256": "03df1a4b1b90fb6626c3ef682031f1c353b0b89391c3fea9d7b741caf3e97954"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9998931381513443,
+          "eval_atomic_r2": 0.9998941266502399,
+          "anchored_norm": 7.999972343444824,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op3/ep5.pt",
+          "checkpoint_sha256": "5f345b1d9bfbdd2af354b9ea100490feecb409d9d4d2b1b370fd7deb42140f08"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9980935616317804,
+          "eval_atomic_r2": 0.9982168951076433,
+          "anchored_norm": 7.999956130981445,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op4/ep5.pt",
+          "checkpoint_sha256": "301ca3b7ce97deca2feecd4495bfcefc5ff8af42f7d1789c3ac11fdf27ea8fd3"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9958236640561453,
+          "eval_atomic_r2": 0.9962136149452266,
+          "anchored_norm": 7.999953269958496,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op5/ep5.pt",
+          "checkpoint_sha256": "9a6bf1bbd44631670f583cf0b4f222b3e98e48adc0aa8048cdff6d02c2116a30"
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "epoch": 10,
+      "mean_val_atomic_r2": 0.9992828748392476,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9994519275520871,
+          "eval_atomic_r2": 0.9994398443120328,
+          "anchored_norm": 7.999967575073242,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op0/ep10.pt",
+          "checkpoint_sha256": "aa94c4d3659a46c3a6940b717f4f7030f1669b14b506dce1abfb4ab313201a63"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9998694212654806,
+          "eval_atomic_r2": 0.9998848007851763,
+          "anchored_norm": 7.9999775886535645,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op1/ep10.pt",
+          "checkpoint_sha256": "ecb1d5affb89ede59b40c4fae9165815964d72a76f3365e35bd9792882bffa06"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9998402726170439,
+          "eval_atomic_r2": 0.9998801763817966,
+          "anchored_norm": 7.999980926513672,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op2/ep10.pt",
+          "checkpoint_sha256": "34f579bd1bf6c4aad73e99ef78e6268b7a8c8fd6bd63061b5ec1cb90af8efc7e"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999230164497196,
+          "eval_atomic_r2": 0.9999231930896403,
+          "anchored_norm": 7.999975681304932,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op3/ep10.pt",
+          "checkpoint_sha256": "7c146fd964512f3323ad7284fd0937592523fb1571958bd18b404e9f8df98b95"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9990253606430831,
+          "eval_atomic_r2": 0.9991174100075522,
+          "anchored_norm": 7.999963760375977,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op4/ep10.pt",
+          "checkpoint_sha256": "044133c2b288dc217f9f4bc31f0df9cf2bc246bde5976538239dc72219fcaa3c"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9975872505080708,
+          "eval_atomic_r2": 0.9978426824337944,
+          "anchored_norm": 7.999960422515869,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op5/ep10.pt",
+          "checkpoint_sha256": "06678bccc1ac819ad041f611f1ec8b581d1f7203ab32a7240f507302545f6e9d"
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "epoch": 15,
+      "mean_val_atomic_r2": 0.9993942314876337,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9995483410569432,
+          "eval_atomic_r2": 0.9995376059376999,
+          "anchored_norm": 7.999968528747559,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op0/ep15.pt",
+          "checkpoint_sha256": "f97714f9eef31b22aab57ada318eb97eef3c5c1f0f256b9290e81bcea9c3f87d"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9999022782278691,
+          "eval_atomic_r2": 0.9999138538463751,
+          "anchored_norm": 7.9999775886535645,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op1/ep15.pt",
+          "checkpoint_sha256": "a3ab2e9a6cfe0450d46178dbcb3b933a54f9e7bb67f94e6fecfd7dea97b118d5"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9998834910955754,
+          "eval_atomic_r2": 0.9999175607867318,
+          "anchored_norm": 7.99998140335083,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op2/ep15.pt",
+          "checkpoint_sha256": "e0e389ebdb79c693b6a74d0d5dc453b70d09724b4871b7963bf7aa9811da30c7"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999448693691037,
+          "eval_atomic_r2": 0.9999456791955419,
+          "anchored_norm": 7.999976634979248,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op3/ep15.pt",
+          "checkpoint_sha256": "4aa3d1266569c47b2343433e50936db42b7a18e084c8dfdfcd78d9e6be018b3c"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9990781866018932,
+          "eval_atomic_r2": 0.9991525825803415,
+          "anchored_norm": 7.999965190887451,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op4/ep15.pt",
+          "checkpoint_sha256": "3489a1faf23811124d102aa11da8987d8ab65a4bcc3b8c961b4c9de9306ae1e6"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9980082225744181,
+          "eval_atomic_r2": 0.9983202528754389,
+          "anchored_norm": 7.999964237213135,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op5/ep15.pt",
+          "checkpoint_sha256": "2f904f2ff4bd02a4c9be234a2fb55945c3cf360d5c43cb22ac81012c703bf382"
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "epoch": 25,
+      "mean_val_atomic_r2": 0.9996576385025558,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9996957883869001,
+          "eval_atomic_r2": 0.9996892758578191,
+          "anchored_norm": 7.999969005584717,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op0/ep25.pt",
+          "checkpoint_sha256": "263c48a428d82f2363adc9d4cb4c5466366d296de4cf98b4a1648421b854b803"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9999358116322525,
+          "eval_atomic_r2": 0.9999448165338297,
+          "anchored_norm": 7.999980449676514,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op1/ep25.pt",
+          "checkpoint_sha256": "b5332e57988976411081769bc7a8f9838a10217c101b3ad1c14439ea96692f9c"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999183791094197,
+          "eval_atomic_r2": 0.9999417434577573,
+          "anchored_norm": 7.999983310699463,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op2/ep25.pt",
+          "checkpoint_sha256": "2197c476fbe0f1c3557d3d69d38a175c325427ac323e933cb5e1592c303d7d50"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999662988879443,
+          "eval_atomic_r2": 0.9999669009081117,
+          "anchored_norm": 7.9999775886535645,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op3/ep25.pt",
+          "checkpoint_sha256": "ac38e1ed770c2f1ec13db7508e265ffe18be4b5599864afa2a785449f47b5588"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.9995012867938332,
+          "eval_atomic_r2": 0.9995441551581682,
+          "anchored_norm": 7.999971866607666,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op4/ep25.pt",
+          "checkpoint_sha256": "155323a697b710b0c0157f4abed845e27ee80d928092b2713dc957440700c3cb"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.9989282662049851,
+          "eval_atomic_r2": 0.9990288886099514,
+          "anchored_norm": 7.999968528747559,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op5/ep25.pt",
+          "checkpoint_sha256": "52e071b9613de00a5db1372b59c78ee00b6a4056765bce6a991c7e2dc291b584"
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "epoch": 40,
+      "mean_val_atomic_r2": 0.9997503783766848,
+      "all_six_val_at_least_0.98": true,
+      "specialists": [
+        {
+          "op": 0,
+          "val_atomic_r2": 0.9997469411707856,
+          "eval_atomic_r2": 0.9997393611474524,
+          "anchored_norm": 7.999969005584717,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op0/ep40.pt",
+          "checkpoint_sha256": "e758654c30cf9c823ee45d0db8e36eab080f4130f23169fada6612b362794af5"
+        },
+        {
+          "op": 1,
+          "val_atomic_r2": 0.9999498634397604,
+          "eval_atomic_r2": 0.9999578311632383,
+          "anchored_norm": 7.999980926513672,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op1/ep40.pt",
+          "checkpoint_sha256": "072d33c7b371de1774a8066df36d0b288d3e1430b6ad7ea898664268f5ff09ec"
+        },
+        {
+          "op": 2,
+          "val_atomic_r2": 0.9999371461488491,
+          "eval_atomic_r2": 0.9999596128738891,
+          "anchored_norm": 7.999983787536621,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op2/ep40.pt",
+          "checkpoint_sha256": "a6e615ef1bf46098bfb4e4ee08f4eba5d1de29c002eb2fe8b3b9de3425c52fa9"
+        },
+        {
+          "op": 3,
+          "val_atomic_r2": 0.9999758338785565,
+          "eval_atomic_r2": 0.9999764366801448,
+          "anchored_norm": 7.9999799728393555,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op3/ep40.pt",
+          "checkpoint_sha256": "ba404e331a447ef2830806e5d610e2905f09e3f1371d83040a79f5013cf3b1b2"
+        },
+        {
+          "op": 4,
+          "val_atomic_r2": 0.999680151712273,
+          "eval_atomic_r2": 0.9997009030252547,
+          "anchored_norm": 7.999973297119141,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op4/ep40.pt",
+          "checkpoint_sha256": "ace49d71047efd72c2da39a5d87c9b4995bf5a79befac1849f189412c6287209"
+        },
+        {
+          "op": 5,
+          "val_atomic_r2": 0.999212333909884,
+          "eval_atomic_r2": 0.9993593743080017,
+          "anchored_norm": 7.999971389770508,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op5/ep40.pt",
+          "checkpoint_sha256": "ced6c8548b2b8b900730084e6c84199509ec5e4e4b621aa036b348c316d8e8f9"
+        }
+      ]
+    }
+  ],
+  "seeds": [
+    {
+      "seed": 0,
+      "selected": true,
+      "epoch": 40,
+      "specialists": [
+        {
+          "op": 0,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op0/ep40.pt",
+          "checkpoint_sha256": "5bfd8a9b5bc879295e30478decc36751c533ed9df683414bc9d8f814e2c62b91",
+          "eval_atomic_r2": 0.9996790050339054,
+          "anchored_norm": 7.999983310699463
+        },
+        {
+          "op": 1,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op1/ep40.pt",
+          "checkpoint_sha256": "b85656899c8262544f9aeb9e4f41104f64429cf855bf9a5d1dd6a535221b384d",
+          "eval_atomic_r2": 0.9999545159108153,
+          "anchored_norm": 7.99998664855957
+        },
+        {
+          "op": 2,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op2/ep40.pt",
+          "checkpoint_sha256": "f46c4e1052fb4adf123758d23525d039b713a078f2dbe3e6c5cb8472c8512bc6",
+          "eval_atomic_r2": 0.9999561641948691,
+          "anchored_norm": 7.9999847412109375
+        },
+        {
+          "op": 3,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op3/ep40.pt",
+          "checkpoint_sha256": "ad8d87a029a75cea017d45a2e9e0950ca05d1b5e28bbcbd1c75995d9c3c15157",
+          "eval_atomic_r2": 0.9999760301258706,
+          "anchored_norm": 7.999984264373779
+        },
+        {
+          "op": 4,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op4/ep40.pt",
+          "checkpoint_sha256": "88685c54b2a4b0bc9de148ba4c9ff072acbd01470697a02577d5bb94ede0b267",
+          "eval_atomic_r2": 0.9997201647941101,
+          "anchored_norm": 7.999985694885254
+        },
+        {
+          "op": 5,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed0/op5/ep40.pt",
+          "checkpoint_sha256": "6a57fc3c2908de01b8f60d9f30b58ed9e928771eaca8ac2e96bee96d3e6bb758",
+          "eval_atomic_r2": 0.9994469484756702,
+          "anchored_norm": 7.999984264373779
+        }
+      ],
+      "gate": {
+        "passed": true,
+        "eval_atomic_r2_all_at_least_0.98": true,
+        "all_norms_within_1pct_sqrt64": true,
+        "reason": "passed"
+      }
+    },
+    {
+      "seed": 1,
+      "selected": true,
+      "epoch": 40,
+      "specialists": [
+        {
+          "op": 0,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op0/ep40.pt",
+          "checkpoint_sha256": "483b9795c0586d307984452f26cad33b4557b6a2ef0b57fc5ba7684b9acae344",
+          "eval_atomic_r2": 0.9996779387272322,
+          "anchored_norm": 7.9999775886535645
+        },
+        {
+          "op": 1,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op1/ep40.pt",
+          "checkpoint_sha256": "17a3a0b6b0d1ec422f7b5f6785801faeff159e6214fdd9b64b3102ac0324719c",
+          "eval_atomic_r2": 0.9999550698443616,
+          "anchored_norm": 7.999984264373779
+        },
+        {
+          "op": 2,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op2/ep40.pt",
+          "checkpoint_sha256": "534c594b83faf51b4a594d6e214d8a79506c1336ef02a331ccbf031762cef545",
+          "eval_atomic_r2": 0.9999600019497816,
+          "anchored_norm": 7.999984264373779
+        },
+        {
+          "op": 3,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op3/ep40.pt",
+          "checkpoint_sha256": "65dfcf7e621657816b1b72839267504c5774c2344d6f9d1b87c33dd389394b02",
+          "eval_atomic_r2": 0.9999766132275755,
+          "anchored_norm": 7.999981880187988
+        },
+        {
+          "op": 4,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op4/ep40.pt",
+          "checkpoint_sha256": "62fd486c4de099abfa94217f5e20011f35232c77bd4f9a10bcda14b4ba020359",
+          "eval_atomic_r2": 0.9996525457293248,
+          "anchored_norm": 7.9999823570251465
+        },
+        {
+          "op": 5,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed1/op5/ep40.pt",
+          "checkpoint_sha256": "5308fd33be0dc9091060630dda72f0ff543188e2d0d679818209739eb43a5a77",
+          "eval_atomic_r2": 0.9991684215164564,
+          "anchored_norm": 7.999980926513672
+        }
+      ],
+      "gate": {
+        "passed": true,
+        "eval_atomic_r2_all_at_least_0.98": true,
+        "all_norms_within_1pct_sqrt64": true,
+        "reason": "passed"
+      }
+    },
+    {
+      "seed": 2,
+      "selected": true,
+      "epoch": 40,
+      "specialists": [
+        {
+          "op": 0,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op0/ep40.pt",
+          "checkpoint_sha256": "365aafc9b0111288468154c06a4bec6af38b835567cbeb661be5157d8346d8d9",
+          "eval_atomic_r2": 0.9997330226930838,
+          "anchored_norm": 7.999980449676514
+        },
+        {
+          "op": 1,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op1/ep40.pt",
+          "checkpoint_sha256": "cc83839aa502b30f1ae4133fd0ef4128bc98c9bfa59792e7681ae59b8ded94d7",
+          "eval_atomic_r2": 0.9999561501377128,
+          "anchored_norm": 7.999984264373779
+        },
+        {
+          "op": 2,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op2/ep40.pt",
+          "checkpoint_sha256": "4395dbfb399b5d8da85b2c5b2a2c087035bb6692781f11ee3f752ffccad1a7f5",
+          "eval_atomic_r2": 0.9999475758891614,
+          "anchored_norm": 7.999983787536621
+        },
+        {
+          "op": 3,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op3/ep40.pt",
+          "checkpoint_sha256": "83c370d407e423bfc4d858826e361046cbbee9270954d7e01a6716bb0b914b77",
+          "eval_atomic_r2": 0.9999798891791479,
+          "anchored_norm": 7.999980449676514
+        },
+        {
+          "op": 4,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op4/ep40.pt",
+          "checkpoint_sha256": "632cd495715fbb0fb769b51a874762282ab5b6ca14077cf707b59e8dd59082b9",
+          "eval_atomic_r2": 0.999725018505542,
+          "anchored_norm": 7.999972820281982
+        },
+        {
+          "op": 5,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed2/op5/ep40.pt",
+          "checkpoint_sha256": "b6f2f9082918c6eb031ebae8cf29fec9dce4162a01136a0d8677b2704d972376",
+          "eval_atomic_r2": 0.999219874351086,
+          "anchored_norm": 7.999974727630615
+        }
+      ],
+      "gate": {
+        "passed": true,
+        "eval_atomic_r2_all_at_least_0.98": true,
+        "all_norms_within_1pct_sqrt64": true,
+        "reason": "passed"
+      }
+    },
+    {
+      "seed": 3,
+      "selected": true,
+      "epoch": 40,
+      "specialists": [
+        {
+          "op": 0,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op0/ep40.pt",
+          "checkpoint_sha256": "ed608e1aba076bd99245617e844c6acee9e6ea19ce3d99048204f72ebe121066",
+          "eval_atomic_r2": 0.999707522823925,
+          "anchored_norm": 7.999979496002197
+        },
+        {
+          "op": 1,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op1/ep40.pt",
+          "checkpoint_sha256": "944a0ed46c431b31b8ca3fa7d52134c590be235b861a0988103dfe218a5103e6",
+          "eval_atomic_r2": 0.999926799197732,
+          "anchored_norm": 7.999985218048096
+        },
+        {
+          "op": 2,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op2/ep40.pt",
+          "checkpoint_sha256": "4554d8f3f974d7354f4bfb998e98607c6a27b2e01e7e4a99a90c4fd16afb4605",
+          "eval_atomic_r2": 0.9999476512788784,
+          "anchored_norm": 7.9999847412109375
+        },
+        {
+          "op": 3,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op3/ep40.pt",
+          "checkpoint_sha256": "51e5f256030920f56e6b2031bc352b2c01ef2f27e289417e00747e74f373d814",
+          "eval_atomic_r2": 0.9999716846131144,
+          "anchored_norm": 7.999983787536621
+        },
+        {
+          "op": 4,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op4/ep40.pt",
+          "checkpoint_sha256": "1d57ac3f1085f55126ecf8eee5e9b7ae7a749e311dcb0f32e0e97b32274a07ee",
+          "eval_atomic_r2": 0.999735966220389,
+          "anchored_norm": 7.999980926513672
+        },
+        {
+          "op": 5,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed3/op5/ep40.pt",
+          "checkpoint_sha256": "4ff0192f7721c57ff4e0c86225b8febece71606b89a040bc1ba06d50aad2baa6",
+          "eval_atomic_r2": 0.9992689300309148,
+          "anchored_norm": 7.999980449676514
+        }
+      ],
+      "gate": {
+        "passed": true,
+        "eval_atomic_r2_all_at_least_0.98": true,
+        "all_norms_within_1pct_sqrt64": true,
+        "reason": "passed"
+      }
+    },
+    {
+      "seed": 4,
+      "selected": true,
+      "epoch": 40,
+      "specialists": [
+        {
+          "op": 0,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op0/ep40.pt",
+          "checkpoint_sha256": "e758654c30cf9c823ee45d0db8e36eab080f4130f23169fada6612b362794af5",
+          "eval_atomic_r2": 0.9997393611474524,
+          "anchored_norm": 7.999969005584717
+        },
+        {
+          "op": 1,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op1/ep40.pt",
+          "checkpoint_sha256": "072d33c7b371de1774a8066df36d0b288d3e1430b6ad7ea898664268f5ff09ec",
+          "eval_atomic_r2": 0.9999578311632383,
+          "anchored_norm": 7.999980926513672
+        },
+        {
+          "op": 2,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op2/ep40.pt",
+          "checkpoint_sha256": "a6e615ef1bf46098bfb4e4ee08f4eba5d1de29c002eb2fe8b3b9de3425c52fa9",
+          "eval_atomic_r2": 0.9999596128738891,
+          "anchored_norm": 7.999983787536621
+        },
+        {
+          "op": 3,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op3/ep40.pt",
+          "checkpoint_sha256": "ba404e331a447ef2830806e5d610e2905f09e3f1371d83040a79f5013cf3b1b2",
+          "eval_atomic_r2": 0.9999764366801448,
+          "anchored_norm": 7.9999799728393555
+        },
+        {
+          "op": 4,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op4/ep40.pt",
+          "checkpoint_sha256": "ace49d71047efd72c2da39a5d87c9b4995bf5a79befac1849f189412c6287209",
+          "eval_atomic_r2": 0.9997009030252547,
+          "anchored_norm": 7.999973297119141
+        },
+        {
+          "op": 5,
+          "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase3_a4/seed4/op5/ep40.pt",
+          "checkpoint_sha256": "ced6c8548b2b8b900730084e6c84199509ec5e4e4b621aa036b348c316d8e8f9",
+          "eval_atomic_r2": 0.9993593743080017,
+          "anchored_norm": 7.999971389770508
+        }
+      ],
+      "gate": {
+        "passed": true,
+        "eval_atomic_r2_all_at_least_0.98": true,
+        "all_norms_within_1pct_sqrt64": true,
+        "reason": "passed"
+      }
+    }
+  ]
+}

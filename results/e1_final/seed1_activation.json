@@ -1,0 +1,35 @@
+{
+  "seed": 1,
+  "method": "activation",
+  "checkpoint": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase1_general_seed1.pt",
+  "checkpoint_sha256": "d8996db9d02eb97071141f3e519c95e9207c8a21c579732d77348ed6d1998356",
+  "mask_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/phase2/mask_seed1_activation.pt",
+  "mask_sha256": "b9e3c31350d9f67313a3e30b3f0482da6ed1b3354cc832c3d91949bad722a85f",
+  "op_scores": {
+    "0": {
+      "r2": 0.8369599792709747,
+      "full_general_r2": 0.9986366741528004
+    },
+    "1": {
+      "r2": 0.8782207462224537,
+      "full_general_r2": 0.9993502243326148
+    },
+    "2": {
+      "r2": 0.9200631564552466,
+      "full_general_r2": 0.9995127195752967
+    },
+    "3": {
+      "r2": 0.9068450549762178,
+      "full_general_r2": 0.999691559670064
+    },
+    "4": {
+      "r2": 0.7258047283236968,
+      "full_general_r2": 0.9959730892625082
+    },
+    "5": {
+      "r2": 0.667211866947067,
+      "full_general_r2": 0.9921333980930945
+    }
+  },
+  "retention": 0.822517588699276
+}

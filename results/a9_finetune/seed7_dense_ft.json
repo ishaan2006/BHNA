@@ -1,0 +1,70 @@
+{
+  "arm": "dense_ft",
+  "backend": {
+    "checkpoint_sha256": "8e43e1c687c6d1ac630ff8d0200d09efeea524b8fb42591c0ddf0004f37d588f",
+    "mask_sha256": "839d2f5966a57f78b8e44646b73272865134384b3a49e516759a386a4a605756",
+    "parent_checkpoint": "phase1_general_seed7.pt",
+    "parent_checkpoint_sha256": "6f6983ded59fb964c9d3a154c9b22ca619e710b1b39f1cae99c260200f4512c5"
+  },
+  "backend_lr": 0.001,
+  "backend_trainable_coordinates": 61920,
+  "checkpoint_path": "/Users/ishaandixit/interesting_project/bhna/checkpoints/a9_finetune/seed7/dense_ft.pt",
+  "checkpoint_sha256": "e5bc5196434474b7b1ddf3c61f181d489d50aa5327ecfdca3b3798be70f8ec92",
+  "depths": {
+    "2": {
+      "fvu": 0.0011834666492462897,
+      "log10_fvu": -2.9268439762244514,
+      "r2": 0.9988165333507537
+    },
+    "3": {
+      "fvu": 0.0025720443543371108,
+      "log10_fvu": -2.5897215463707695,
+      "r2": 0.9974279556456629
+    },
+    "4": {
+      "fvu": 0.0030805681556115294,
+      "log10_fvu": -2.5113691782750323,
+      "r2": 0.9969194318443885
+    },
+    "6": {
+      "fvu": 0.00704465640419194,
+      "log10_fvu": -2.1521401843008925,
+      "r2": 0.9929553435958081
+    },
+    "8": {
+      "fvu": 0.008682903462785219,
+      "log10_fvu": -2.061335027471245,
+      "r2": 0.9913170965372148
+    }
+  },
+  "device": "mps",
+  "epochs": 10,
+  "experiment_id": "bhna_v1_a9_incontext_finetune",
+  "final_train_loss": 0.0005100775168480202,
+  "finetune": true,
+  "k": 4,
+  "n_eval": 4000,
+  "n_train": 60000,
+  "op_accuracy": {
+    "0": 1.0,
+    "1": 0.9994999766349792,
+    "2": 0.999750018119812,
+    "3": 0.9990000128746033,
+    "4": 0.9980000257492065,
+    "5": 0.9932500123977661
+  },
+  "op_accuracy_mean": 0.9982500076293945,
+  "per_op_r2": {
+    "0": 0.999759715116164,
+    "1": 0.9998093848519186,
+    "2": 0.9998190940626501,
+    "3": 0.9998730138780904,
+    "4": 0.9979323045417344,
+    "5": 0.9963856339256439
+  },
+  "seed": 7,
+  "slope": 0.13959633482406647,
+  "tiny": false,
+  "updates": 14070,
+  "wall_time_s": 64.58564566599671
+}

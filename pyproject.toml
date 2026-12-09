@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bhna"
+version = "0.1.0"
+description = "BHNA v1.1: Masked Contiguous Substrate and R^4 Compositional Benchmark"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "torch",
+    "numpy",
+    "pyyaml",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[tool.setuptools]
+packages = ["bhna"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

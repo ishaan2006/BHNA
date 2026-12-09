@@ -1,0 +1,12 @@
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+checkpoints/
+campaign/queue/jobs/*/job.log
+campaign/queue/claim.lock/
+campaign/queue/jobs/*/status.json
+paper/*.aux
+paper/*.log
+paper/*.out
